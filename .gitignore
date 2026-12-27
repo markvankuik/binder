@@ -1,0 +1,10 @@
+.DS_Store
+.build/
+Binder.app/
+
+# Downloaded by tools/fetch-assets.sh, not part of the source.
+Resources/cards/
+Resources/seed-prices.json
+
+# Your own card photos stay on your Mac.
+Resources/photos/

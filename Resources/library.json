@@ -1,0 +1,4693 @@
+{
+ "version": 1,
+ "cards": [
+  {
+   "key": "demo-1-1",
+   "page": "demo-1",
+   "pocket": 1,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/base1-1.webp",
+   "productId": 273696,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "base1-1",
+   "name": "Alakazam",
+   "setId": "base1",
+   "setName": "Base Set",
+   "number": "1",
+   "setTotal": 102,
+   "rarity": "Rare",
+   "illustrator": "Ken Sugimori",
+   "types": [
+    "Psychic"
+   ],
+   "category": "Pokemon",
+   "release": "1999-01-09",
+   "image": "cards/base1-1.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-1-2",
+   "page": "demo-1",
+   "pocket": 2,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/base1-2.webp",
+   "productId": 273697,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "base1-2",
+   "name": "Blastoise",
+   "setId": "base1",
+   "setName": "Base Set",
+   "number": "2",
+   "setTotal": 102,
+   "rarity": "Rare",
+   "illustrator": "Ken Sugimori",
+   "types": [
+    "Water"
+   ],
+   "category": "Pokemon",
+   "release": "1999-01-09",
+   "image": "cards/base1-2.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-1-3",
+   "page": "demo-1",
+   "pocket": 3,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/base1-4.webp",
+   "productId": 273699,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "base1-4",
+   "name": "Charizard",
+   "setId": "base1",
+   "setName": "Base Set",
+   "number": "4",
+   "setTotal": 102,
+   "rarity": "Rare",
+   "illustrator": "Mitsuhiro Arita",
+   "types": [
+    "Fire"
+   ],
+   "category": "Pokemon",
+   "release": "1999-01-09",
+   "image": "cards/base1-4.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-1-4",
+   "page": "demo-1",
+   "pocket": 4,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/base1-6.webp",
+   "productId": 273701,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "base1-6",
+   "name": "Gyarados",
+   "setId": "base1",
+   "setName": "Base Set",
+   "number": "6",
+   "setTotal": 102,
+   "rarity": "Rare",
+   "illustrator": "Mitsuhiro Arita",
+   "types": [
+    "Water"
+   ],
+   "category": "Pokemon",
+   "release": "1999-01-09",
+   "image": "cards/base1-6.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-1-5",
+   "page": "demo-1",
+   "pocket": 5,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/base1-8.webp",
+   "productId": 273703,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "base1-8",
+   "name": "Machamp",
+   "setId": "base1",
+   "setName": "Base Set",
+   "number": "8",
+   "setTotal": 102,
+   "rarity": "Rare",
+   "illustrator": "Ken Sugimori",
+   "types": [
+    "Fighting"
+   ],
+   "category": "Pokemon",
+   "release": "1999-01-09",
+   "image": "cards/base1-8.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-1-6",
+   "page": "demo-1",
+   "pocket": 6,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/base1-10.webp",
+   "productId": 273705,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "base1-10",
+   "name": "Mewtwo",
+   "setId": "base1",
+   "setName": "Base Set",
+   "number": "10",
+   "setTotal": 102,
+   "rarity": "Rare",
+   "illustrator": "Ken Sugimori",
+   "types": [
+    "Psychic"
+   ],
+   "category": "Pokemon",
+   "release": "1999-01-09",
+   "image": "cards/base1-10.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-1-7",
+   "page": "demo-1",
+   "pocket": 7,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/base1-14.webp",
+   "productId": 273709,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "base1-14",
+   "name": "Raichu",
+   "setId": "base1",
+   "setName": "Base Set",
+   "number": "14",
+   "setTotal": 102,
+   "rarity": "Rare",
+   "illustrator": "Ken Sugimori",
+   "types": [
+    "Lightning"
+   ],
+   "category": "Pokemon",
+   "release": "1999-01-09",
+   "image": "cards/base1-14.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-1-8",
+   "page": "demo-1",
+   "pocket": 8,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/base1-15.webp",
+   "productId": 273710,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "base1-15",
+   "name": "Venusaur",
+   "setId": "base1",
+   "setName": "Base Set",
+   "number": "15",
+   "setTotal": 102,
+   "rarity": "Rare",
+   "illustrator": "Mitsuhiro Arita",
+   "types": [
+    "Grass"
+   ],
+   "category": "Pokemon",
+   "release": "1999-01-09",
+   "image": "cards/base1-15.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-1-9",
+   "page": "demo-1",
+   "pocket": 9,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/base1-16.webp",
+   "productId": 273711,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "base1-16",
+   "name": "Zapdos",
+   "setId": "base1",
+   "setName": "Base Set",
+   "number": "16",
+   "setTotal": 102,
+   "rarity": "Rare",
+   "illustrator": "Ken Sugimori",
+   "types": [
+    "Lightning"
+   ],
+   "category": "Pokemon",
+   "release": "1999-01-09",
+   "image": "cards/base1-16.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-2-1",
+   "page": "demo-2",
+   "pocket": 1,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/base1-44.webp",
+   "productId": 273739,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "base1-44",
+   "name": "Bulbasaur",
+   "setId": "base1",
+   "setName": "Base Set",
+   "number": "44",
+   "setTotal": 102,
+   "rarity": "Common",
+   "illustrator": "Mitsuhiro Arita",
+   "types": [
+    "Grass"
+   ],
+   "category": "Pokemon",
+   "release": "1999-01-09",
+   "image": "cards/base1-44.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-2-2",
+   "page": "demo-2",
+   "pocket": 2,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/base1-46.webp",
+   "productId": 273741,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "base1-46",
+   "name": "Charmander",
+   "setId": "base1",
+   "setName": "Base Set",
+   "number": "46",
+   "setTotal": 102,
+   "rarity": "Common",
+   "illustrator": "Mitsuhiro Arita",
+   "types": [
+    "Fire"
+   ],
+   "category": "Pokemon",
+   "release": "1999-01-09",
+   "image": "cards/base1-46.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-2-3",
+   "page": "demo-2",
+   "pocket": 3,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/base1-63.webp",
+   "productId": 273758,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "base1-63",
+   "name": "Squirtle",
+   "setId": "base1",
+   "setName": "Base Set",
+   "number": "63",
+   "setTotal": 102,
+   "rarity": "Common",
+   "illustrator": "Mitsuhiro Arita",
+   "types": [
+    "Water"
+   ],
+   "category": "Pokemon",
+   "release": "1999-01-09",
+   "image": "cards/base1-63.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-2-4",
+   "page": "demo-2",
+   "pocket": 4,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/base1-58.webp",
+   "productId": 273753,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "base1-58",
+   "name": "Pikachu",
+   "setId": "base1",
+   "setName": "Base Set",
+   "number": "58",
+   "setTotal": 102,
+   "rarity": "Common",
+   "illustrator": "Mitsuhiro Arita",
+   "types": [
+    "Lightning"
+   ],
+   "category": "Pokemon",
+   "release": "1999-01-09",
+   "image": "cards/base1-58.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-2-5",
+   "page": "demo-2",
+   "pocket": 5,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/base2-3.webp",
+   "productId": 273800,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "base2-3",
+   "name": "Flareon",
+   "setId": "base2",
+   "setName": "Jungle",
+   "number": "3",
+   "setTotal": 64,
+   "rarity": "Rare",
+   "illustrator": "Kagemaru Himeno",
+   "types": [
+    "Fire"
+   ],
+   "category": "Pokemon",
+   "release": "1999-06-16",
+   "image": "cards/base2-3.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-2-6",
+   "page": "demo-2",
+   "pocket": 6,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/base2-4.webp",
+   "productId": 273801,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "base2-4",
+   "name": "Jolteon",
+   "setId": "base2",
+   "setName": "Jungle",
+   "number": "4",
+   "setTotal": 64,
+   "rarity": "Rare",
+   "illustrator": "Kagemaru Himeno",
+   "types": [
+    "Lightning"
+   ],
+   "category": "Pokemon",
+   "release": "1999-06-16",
+   "image": "cards/base2-4.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-2-7",
+   "page": "demo-2",
+   "pocket": 7,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/base2-12.webp",
+   "productId": 273809,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "base2-12",
+   "name": "Vaporeon",
+   "setId": "base2",
+   "setName": "Jungle",
+   "number": "12",
+   "setTotal": 64,
+   "rarity": "Rare",
+   "illustrator": "Kagemaru Himeno",
+   "types": [
+    "Water"
+   ],
+   "category": "Pokemon",
+   "release": "1999-06-16",
+   "image": "cards/base2-12.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-2-8",
+   "page": "demo-2",
+   "pocket": 8,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/base2-11.webp",
+   "productId": 273808,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "base2-11",
+   "name": "Snorlax",
+   "setId": "base2",
+   "setName": "Jungle",
+   "number": "11",
+   "setTotal": 64,
+   "rarity": "Rare",
+   "illustrator": "Ken Sugimori",
+   "types": [
+    "Colorless"
+   ],
+   "category": "Pokemon",
+   "release": "1999-06-16",
+   "image": "cards/base2-11.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-2-9",
+   "page": "demo-2",
+   "pocket": 9,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/base2-10.webp",
+   "productId": 273807,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "base2-10",
+   "name": "Scyther",
+   "setId": "base2",
+   "setName": "Jungle",
+   "number": "10",
+   "setTotal": 64,
+   "rarity": "Rare",
+   "illustrator": "Ken Sugimori",
+   "types": [
+    "Grass"
+   ],
+   "category": "Pokemon",
+   "release": "1999-06-16",
+   "image": "cards/base2-10.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-3-1",
+   "page": "demo-3",
+   "pocket": 1,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/base3-1.webp",
+   "productId": 273862,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "base3-1",
+   "name": "Aerodactyl",
+   "setId": "base3",
+   "setName": "Fossil",
+   "number": "1",
+   "setTotal": 62,
+   "rarity": "Rare",
+   "illustrator": "Kagemaru Himeno",
+   "types": [
+    "Fighting"
+   ],
+   "category": "Pokemon",
+   "release": "1999-10-10",
+   "image": "cards/base3-1.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-3-2",
+   "page": "demo-3",
+   "pocket": 2,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/base3-4.webp",
+   "productId": 273865,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "base3-4",
+   "name": "Dragonite",
+   "setId": "base3",
+   "setName": "Fossil",
+   "number": "4",
+   "setTotal": 62,
+   "rarity": "Rare",
+   "illustrator": "Kagemaru Himeno",
+   "types": [
+    "Colorless"
+   ],
+   "category": "Pokemon",
+   "release": "1999-10-10",
+   "image": "cards/base3-4.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-3-3",
+   "page": "demo-3",
+   "pocket": 3,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/base3-5.webp",
+   "productId": 273866,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "base3-5",
+   "name": "Gengar",
+   "setId": "base3",
+   "setName": "Fossil",
+   "number": "5",
+   "setTotal": 62,
+   "rarity": "Rare",
+   "illustrator": "Keiji Kinebuchi",
+   "types": [
+    "Psychic"
+   ],
+   "category": "Pokemon",
+   "release": "1999-10-10",
+   "image": "cards/base3-5.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-3-4",
+   "page": "demo-3",
+   "pocket": 4,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/base3-10.webp",
+   "productId": 273871,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "base3-10",
+   "name": "Lapras",
+   "setId": "base3",
+   "setName": "Fossil",
+   "number": "10",
+   "setTotal": 62,
+   "rarity": "Rare",
+   "illustrator": "Ken Sugimori",
+   "types": [
+    "Water"
+   ],
+   "category": "Pokemon",
+   "release": "1999-10-10",
+   "image": "cards/base3-10.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-3-5",
+   "page": "demo-3",
+   "pocket": 5,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/base3-15.webp",
+   "productId": 273876,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "base3-15",
+   "name": "Zapdos",
+   "setId": "base3",
+   "setName": "Fossil",
+   "number": "15",
+   "setTotal": 62,
+   "rarity": "Rare",
+   "illustrator": "Mitsuhiro Arita",
+   "types": [
+    "Lightning"
+   ],
+   "category": "Pokemon",
+   "release": "1999-10-10",
+   "image": "cards/base3-15.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-3-6",
+   "page": "demo-3",
+   "pocket": 6,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/base3-2.webp",
+   "productId": 273863,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "base3-2",
+   "name": "Articuno",
+   "setId": "base3",
+   "setName": "Fossil",
+   "number": "2",
+   "setTotal": 62,
+   "rarity": "Rare",
+   "illustrator": "Mitsuhiro Arita",
+   "types": [
+    "Water"
+   ],
+   "category": "Pokemon",
+   "release": "1999-10-10",
+   "image": "cards/base3-2.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-3-7",
+   "page": "demo-3",
+   "pocket": 7,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/base2-60.webp",
+   "productId": 273857,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "base2-60",
+   "name": "Pikachu",
+   "setId": "base2",
+   "setName": "Jungle",
+   "number": "60",
+   "setTotal": 64,
+   "rarity": "Common",
+   "illustrator": "Ken Sugimori",
+   "types": [
+    "Lightning"
+   ],
+   "category": "Pokemon",
+   "release": "1999-06-16",
+   "image": "cards/base2-60.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-3-8",
+   "page": "demo-3",
+   "pocket": 8,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/base1-3.webp",
+   "productId": 273698,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "base1-3",
+   "name": "Chansey",
+   "setId": "base1",
+   "setName": "Base Set",
+   "number": "3",
+   "setTotal": 102,
+   "rarity": "Rare",
+   "illustrator": "Ken Sugimori",
+   "types": [
+    "Colorless"
+   ],
+   "category": "Pokemon",
+   "release": "1999-01-09",
+   "image": "cards/base1-3.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-3-9",
+   "page": "demo-3",
+   "pocket": 9,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/base1-12.webp",
+   "productId": 273707,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "base1-12",
+   "name": "Ninetales",
+   "setId": "base1",
+   "setName": "Base Set",
+   "number": "12",
+   "setTotal": 102,
+   "rarity": "Rare",
+   "illustrator": "Ken Sugimori",
+   "types": [
+    "Fire"
+   ],
+   "category": "Pokemon",
+   "release": "1999-01-09",
+   "image": "cards/base1-12.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-4-1",
+   "page": "demo-4",
+   "pocket": 1,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/sv03.5-166.webp",
+   "productId": 733761,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "sv03.5-166",
+   "name": "Bulbasaur",
+   "setId": "sv03.5",
+   "setName": "151",
+   "number": "166",
+   "setTotal": 165,
+   "rarity": "Illustration rare",
+   "illustrator": "Yoriyuki Ikegami",
+   "types": [
+    "Grass"
+   ],
+   "category": "Pokemon",
+   "release": "2023-09-22",
+   "image": "cards/sv03.5-166.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-4-2",
+   "page": "demo-4",
+   "pocket": 2,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/sv03.5-168.webp",
+   "productId": 733763,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "sv03.5-168",
+   "name": "Charmander",
+   "setId": "sv03.5",
+   "setName": "151",
+   "number": "168",
+   "setTotal": 165,
+   "rarity": "Illustration rare",
+   "illustrator": "miki kudo",
+   "types": [
+    "Fire"
+   ],
+   "category": "Pokemon",
+   "release": "2023-09-22",
+   "image": "cards/sv03.5-168.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-4-3",
+   "page": "demo-4",
+   "pocket": 3,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/sv03.5-170.webp",
+   "productId": 733765,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "sv03.5-170",
+   "name": "Squirtle",
+   "setId": "sv03.5",
+   "setName": "151",
+   "number": "170",
+   "setTotal": 165,
+   "rarity": "Illustration rare",
+   "illustrator": "Mitsuhiro Arita",
+   "types": [
+    "Water"
+   ],
+   "category": "Pokemon",
+   "release": "2023-09-22",
+   "image": "cards/sv03.5-170.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-4-4",
+   "page": "demo-4",
+   "pocket": 4,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/sv03.5-173.webp",
+   "productId": 733768,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "sv03.5-173",
+   "name": "Pikachu",
+   "setId": "sv03.5",
+   "setName": "151",
+   "number": "173",
+   "setTotal": 165,
+   "rarity": "Illustration rare",
+   "illustrator": "Hiroyuki Yamamoto",
+   "types": [
+    "Lightning"
+   ],
+   "category": "Pokemon",
+   "release": "2023-09-22",
+   "image": "cards/sv03.5-173.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-4-5",
+   "page": "demo-4",
+   "pocket": 5,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/sv03.5-174.webp",
+   "productId": 733769,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "sv03.5-174",
+   "name": "Nidoking",
+   "setId": "sv03.5",
+   "setName": "151",
+   "number": "174",
+   "setTotal": 165,
+   "rarity": "Illustration rare",
+   "illustrator": "Misaki Hashimoto",
+   "types": [
+    "Darkness"
+   ],
+   "category": "Pokemon",
+   "release": "2023-09-22",
+   "image": "cards/sv03.5-174.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-4-6",
+   "page": "demo-4",
+   "pocket": 6,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/sv03.5-175.webp",
+   "productId": 733770,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "sv03.5-175",
+   "name": "Psyduck",
+   "setId": "sv03.5",
+   "setName": "151",
+   "number": "175",
+   "setTotal": 165,
+   "rarity": "Illustration rare",
+   "illustrator": "Whisker",
+   "types": [
+    "Water"
+   ],
+   "category": "Pokemon",
+   "release": "2023-09-22",
+   "image": "cards/sv03.5-175.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-4-7",
+   "page": "demo-4",
+   "pocket": 7,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/sv03.5-199.webp",
+   "productId": 733794,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "sv03.5-199",
+   "name": "Charizard ex",
+   "setId": "sv03.5",
+   "setName": "151",
+   "number": "199",
+   "setTotal": 165,
+   "rarity": "Special illustration rare",
+   "illustrator": "miki kudo",
+   "types": [
+    "Fire"
+   ],
+   "category": "Pokemon",
+   "release": "2023-09-22",
+   "image": "cards/sv03.5-199.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-4-8",
+   "page": "demo-4",
+   "pocket": 8,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/sv03.5-200.webp",
+   "productId": 733795,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "sv03.5-200",
+   "name": "Blastoise ex",
+   "setId": "sv03.5",
+   "setName": "151",
+   "number": "200",
+   "setTotal": 165,
+   "rarity": "Special illustration rare",
+   "illustrator": "Mitsuhiro Arita",
+   "types": [
+    "Water"
+   ],
+   "category": "Pokemon",
+   "release": "2023-09-22",
+   "image": "cards/sv03.5-200.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-4-9",
+   "page": "demo-4",
+   "pocket": 9,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/sv03.5-198.webp",
+   "productId": 733793,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "sv03.5-198",
+   "name": "Venusaur ex",
+   "setId": "sv03.5",
+   "setName": "151",
+   "number": "198",
+   "setTotal": 165,
+   "rarity": "Special illustration rare",
+   "illustrator": "Yoriyuki Ikegami",
+   "types": [
+    "Grass"
+   ],
+   "category": "Pokemon",
+   "release": "2023-09-22",
+   "image": "cards/sv03.5-198.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-5-1",
+   "page": "demo-5",
+   "pocket": 1,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/sv03.5-001.webp",
+   "productId": 733596,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "sv03.5-001",
+   "name": "Bulbasaur",
+   "setId": "sv03.5",
+   "setName": "151",
+   "number": "001",
+   "setTotal": 165,
+   "rarity": "Common",
+   "illustrator": "Yuu Nishida",
+   "types": [
+    "Grass"
+   ],
+   "category": "Pokemon",
+   "release": "2023-09-22",
+   "image": "cards/sv03.5-001.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-5-2",
+   "page": "demo-5",
+   "pocket": 2,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/sv03.5-004.webp",
+   "productId": 733599,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "sv03.5-004",
+   "name": "Charmander",
+   "setId": "sv03.5",
+   "setName": "151",
+   "number": "004",
+   "setTotal": 165,
+   "rarity": "Common",
+   "illustrator": "GIDORA",
+   "types": [
+    "Fire"
+   ],
+   "category": "Pokemon",
+   "release": "2023-09-22",
+   "image": "cards/sv03.5-004.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-5-3",
+   "page": "demo-5",
+   "pocket": 3,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/sv03.5-007.webp",
+   "productId": 733602,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "sv03.5-007",
+   "name": "Squirtle",
+   "setId": "sv03.5",
+   "setName": "151",
+   "number": "007",
+   "setTotal": 165,
+   "rarity": "Common",
+   "illustrator": "kantaro",
+   "types": [
+    "Water"
+   ],
+   "category": "Pokemon",
+   "release": "2023-09-22",
+   "image": "cards/sv03.5-007.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-5-4",
+   "page": "demo-5",
+   "pocket": 4,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/sv03.5-025.webp",
+   "productId": 733620,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "sv03.5-025",
+   "name": "Pikachu",
+   "setId": "sv03.5",
+   "setName": "151",
+   "number": "025",
+   "setTotal": 165,
+   "rarity": "Common",
+   "illustrator": "Naoyo Kimura",
+   "types": [
+    "Lightning"
+   ],
+   "category": "Pokemon",
+   "release": "2023-09-22",
+   "image": "cards/sv03.5-025.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-5-5",
+   "page": "demo-5",
+   "pocket": 5,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/sv03.5-133.webp",
+   "productId": 733728,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "sv03.5-133",
+   "name": "Eevee",
+   "setId": "sv03.5",
+   "setName": "151",
+   "number": "133",
+   "setTotal": 165,
+   "rarity": "Common",
+   "illustrator": "Narumi Sato",
+   "types": [
+    "Colorless"
+   ],
+   "category": "Pokemon",
+   "release": "2023-09-22",
+   "image": "cards/sv03.5-133.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-5-6",
+   "page": "demo-5",
+   "pocket": 6,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/sv03.5-143.webp",
+   "productId": 733738,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "sv03.5-143",
+   "name": "Snorlax",
+   "setId": "sv03.5",
+   "setName": "151",
+   "number": "143",
+   "setTotal": 165,
+   "rarity": "Uncommon",
+   "illustrator": "HYOGONOSUKE",
+   "types": [
+    "Colorless"
+   ],
+   "category": "Pokemon",
+   "release": "2023-09-22",
+   "image": "cards/sv03.5-143.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-5-7",
+   "page": "demo-5",
+   "pocket": 7,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/sv03.5-150.webp",
+   "productId": 733745,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "sv03.5-150",
+   "name": "Mewtwo",
+   "setId": "sv03.5",
+   "setName": "151",
+   "number": "150",
+   "setTotal": 165,
+   "rarity": "Rare",
+   "illustrator": "AKIRA EGAWA",
+   "types": [
+    "Psychic"
+   ],
+   "category": "Pokemon",
+   "release": "2023-09-22",
+   "image": "cards/sv03.5-150.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-5-8",
+   "page": "demo-5",
+   "pocket": 8,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/sv03.5-094.webp",
+   "productId": 733689,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "sv03.5-094",
+   "name": "Gengar",
+   "setId": "sv03.5",
+   "setName": "151",
+   "number": "094",
+   "setTotal": 165,
+   "rarity": "Rare",
+   "illustrator": "Tomokazu Komiya",
+   "types": [
+    "Psychic"
+   ],
+   "category": "Pokemon",
+   "release": "2023-09-22",
+   "image": "cards/sv03.5-094.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-5-9",
+   "page": "demo-5",
+   "pocket": 9,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/sv03.5-148.webp",
+   "productId": 733743,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "sv03.5-148",
+   "name": "Dragonair",
+   "setId": "sv03.5",
+   "setName": "151",
+   "number": "148",
+   "setTotal": 165,
+   "rarity": "Uncommon",
+   "illustrator": "Sanosuke Sakuma",
+   "types": [
+    "Dragon"
+   ],
+   "category": "Pokemon",
+   "release": "2023-09-22",
+   "image": "cards/sv03.5-148.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-6-1",
+   "page": "demo-6",
+   "pocket": 1,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/neo1-9.webp",
+   "productId": 274409,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "neo1-9",
+   "name": "Lugia",
+   "setId": "neo1",
+   "setName": "Neo Genesis",
+   "number": "9",
+   "setTotal": 111,
+   "rarity": "Rare",
+   "illustrator": "Hironobu Yoshida",
+   "types": [
+    "Colorless"
+   ],
+   "category": "Pokemon",
+   "release": "2000-12-16",
+   "image": "cards/neo1-9.webp",
+   "flag": null,
+   "note": null
+  },
+  {
+   "key": "demo-7-1",
+   "page": "demo-7",
+   "pocket": 1,
+   "depth": 0,
+   "kind": "tcg",
+   "photo": "cards/base3-3.webp",
+   "productId": 273864,
+   "finish": "regular",
+   "language": "en",
+   "firstEdition": false,
+   "cardId": "base3-3",
+   "name": "Ditto",
+   "setId": "base3",
+   "setName": "Fossil",
+   "number": "3",
+   "setTotal": 62,
+   "rarity": "Rare",
+   "illustrator": "Keiji Kinebuchi",
+   "types": [
+    "Colorless"
+   ],
+   "category": "Pokemon",
+   "release": "1999-10-10",
+   "image": "cards/base3-3.webp",
+   "flag": null,
+   "note": null
+  }
+ ],
+ "pages": [
+  {
+   "id": "demo-1",
+   "binder": "Ring binder",
+   "number": 1,
+   "pockets": 9
+  },
+  {
+   "id": "demo-2",
+   "binder": "Ring binder",
+   "number": 2,
+   "pockets": 9
+  },
+  {
+   "id": "demo-3",
+   "binder": "Ring binder",
+   "number": 3,
+   "pockets": 9
+  },
+  {
+   "id": "demo-4",
+   "binder": "Black binder",
+   "number": 1,
+   "pockets": 9
+  },
+  {
+   "id": "demo-5",
+   "binder": "Black binder",
+   "number": 2,
+   "pockets": 9
+  },
+  {
+   "id": "demo-6",
+   "binder": "Toploaders",
+   "number": 1,
+   "pockets": 1
+  },
+  {
+   "id": "demo-7",
+   "binder": "Toploaders",
+   "number": 2,
+   "pockets": 1
+  }
+ ],
+ "sets": [
+  {
+   "id": "base1",
+   "name": "Base Set",
+   "series": "Base",
+   "release": "1999-01-09",
+   "official": 102,
+   "total": 102,
+   "cards": [
+    {
+     "id": "base1-1",
+     "number": "1",
+     "name": "Alakazam",
+     "image": "https://assets.tcgdex.net/en/base/base1/1"
+    },
+    {
+     "id": "base1-2",
+     "number": "2",
+     "name": "Blastoise",
+     "image": "https://assets.tcgdex.net/en/base/base1/2"
+    },
+    {
+     "id": "base1-3",
+     "number": "3",
+     "name": "Chansey",
+     "image": "https://assets.tcgdex.net/en/base/base1/3"
+    },
+    {
+     "id": "base1-4",
+     "number": "4",
+     "name": "Charizard",
+     "image": "https://assets.tcgdex.net/en/base/base1/4"
+    },
+    {
+     "id": "base1-5",
+     "number": "5",
+     "name": "Clefairy",
+     "image": "https://assets.tcgdex.net/en/base/base1/5"
+    },
+    {
+     "id": "base1-6",
+     "number": "6",
+     "name": "Gyarados",
+     "image": "https://assets.tcgdex.net/en/base/base1/6"
+    },
+    {
+     "id": "base1-7",
+     "number": "7",
+     "name": "Hitmonchan",
+     "image": "https://assets.tcgdex.net/en/base/base1/7"
+    },
+    {
+     "id": "base1-8",
+     "number": "8",
+     "name": "Machamp",
+     "image": "https://assets.tcgdex.net/en/base/base1/8"
+    },
+    {
+     "id": "base1-9",
+     "number": "9",
+     "name": "Magneton",
+     "image": "https://assets.tcgdex.net/en/base/base1/9"
+    },
+    {
+     "id": "base1-10",
+     "number": "10",
+     "name": "Mewtwo",
+     "image": "https://assets.tcgdex.net/en/base/base1/10"
+    },
+    {
+     "id": "base1-11",
+     "number": "11",
+     "name": "Nidoking",
+     "image": "https://assets.tcgdex.net/en/base/base1/11"
+    },
+    {
+     "id": "base1-12",
+     "number": "12",
+     "name": "Ninetales",
+     "image": "https://assets.tcgdex.net/en/base/base1/12"
+    },
+    {
+     "id": "base1-13",
+     "number": "13",
+     "name": "Poliwrath",
+     "image": "https://assets.tcgdex.net/en/base/base1/13"
+    },
+    {
+     "id": "base1-14",
+     "number": "14",
+     "name": "Raichu",
+     "image": "https://assets.tcgdex.net/en/base/base1/14"
+    },
+    {
+     "id": "base1-15",
+     "number": "15",
+     "name": "Venusaur",
+     "image": "https://assets.tcgdex.net/en/base/base1/15"
+    },
+    {
+     "id": "base1-16",
+     "number": "16",
+     "name": "Zapdos",
+     "image": "https://assets.tcgdex.net/en/base/base1/16"
+    },
+    {
+     "id": "base1-17",
+     "number": "17",
+     "name": "Beedrill",
+     "image": "https://assets.tcgdex.net/en/base/base1/17"
+    },
+    {
+     "id": "base1-18",
+     "number": "18",
+     "name": "Dragonair",
+     "image": "https://assets.tcgdex.net/en/base/base1/18"
+    },
+    {
+     "id": "base1-19",
+     "number": "19",
+     "name": "Dugtrio",
+     "image": "https://assets.tcgdex.net/en/base/base1/19"
+    },
+    {
+     "id": "base1-20",
+     "number": "20",
+     "name": "Electabuzz",
+     "image": "https://assets.tcgdex.net/en/base/base1/20"
+    },
+    {
+     "id": "base1-21",
+     "number": "21",
+     "name": "Electrode",
+     "image": "https://assets.tcgdex.net/en/base/base1/21"
+    },
+    {
+     "id": "base1-22",
+     "number": "22",
+     "name": "Pidgeotto",
+     "image": "https://assets.tcgdex.net/en/base/base1/22"
+    },
+    {
+     "id": "base1-23",
+     "number": "23",
+     "name": "Arcanine",
+     "image": "https://assets.tcgdex.net/en/base/base1/23"
+    },
+    {
+     "id": "base1-24",
+     "number": "24",
+     "name": "Charmeleon",
+     "image": "https://assets.tcgdex.net/en/base/base1/24"
+    },
+    {
+     "id": "base1-25",
+     "number": "25",
+     "name": "Dewgong",
+     "image": "https://assets.tcgdex.net/en/base/base1/25"
+    },
+    {
+     "id": "base1-26",
+     "number": "26",
+     "name": "Dratini",
+     "image": "https://assets.tcgdex.net/en/base/base1/26"
+    },
+    {
+     "id": "base1-27",
+     "number": "27",
+     "name": "Farfetch'd",
+     "image": "https://assets.tcgdex.net/en/base/base1/27"
+    },
+    {
+     "id": "base1-28",
+     "number": "28",
+     "name": "Growlithe",
+     "image": "https://assets.tcgdex.net/en/base/base1/28"
+    },
+    {
+     "id": "base1-29",
+     "number": "29",
+     "name": "Haunter",
+     "image": "https://assets.tcgdex.net/en/base/base1/29"
+    },
+    {
+     "id": "base1-30",
+     "number": "30",
+     "name": "Ivysaur",
+     "image": "https://assets.tcgdex.net/en/base/base1/30"
+    },
+    {
+     "id": "base1-31",
+     "number": "31",
+     "name": "Jynx",
+     "image": "https://assets.tcgdex.net/en/base/base1/31"
+    },
+    {
+     "id": "base1-32",
+     "number": "32",
+     "name": "Kadabra",
+     "image": "https://assets.tcgdex.net/en/base/base1/32"
+    },
+    {
+     "id": "base1-33",
+     "number": "33",
+     "name": "Kakuna",
+     "image": "https://assets.tcgdex.net/en/base/base1/33"
+    },
+    {
+     "id": "base1-34",
+     "number": "34",
+     "name": "Machoke",
+     "image": "https://assets.tcgdex.net/en/base/base1/34"
+    },
+    {
+     "id": "base1-35",
+     "number": "35",
+     "name": "Magikarp",
+     "image": "https://assets.tcgdex.net/en/base/base1/35"
+    },
+    {
+     "id": "base1-36",
+     "number": "36",
+     "name": "Magmar",
+     "image": "https://assets.tcgdex.net/en/base/base1/36"
+    },
+    {
+     "id": "base1-37",
+     "number": "37",
+     "name": "Nidorino",
+     "image": "https://assets.tcgdex.net/en/base/base1/37"
+    },
+    {
+     "id": "base1-38",
+     "number": "38",
+     "name": "Poliwhirl",
+     "image": "https://assets.tcgdex.net/en/base/base1/38"
+    },
+    {
+     "id": "base1-39",
+     "number": "39",
+     "name": "Porygon",
+     "image": "https://assets.tcgdex.net/en/base/base1/39"
+    },
+    {
+     "id": "base1-40",
+     "number": "40",
+     "name": "Raticate",
+     "image": "https://assets.tcgdex.net/en/base/base1/40"
+    },
+    {
+     "id": "base1-41",
+     "number": "41",
+     "name": "Seel",
+     "image": "https://assets.tcgdex.net/en/base/base1/41"
+    },
+    {
+     "id": "base1-42",
+     "number": "42",
+     "name": "Wartortle",
+     "image": "https://assets.tcgdex.net/en/base/base1/42"
+    },
+    {
+     "id": "base1-43",
+     "number": "43",
+     "name": "Abra",
+     "image": "https://assets.tcgdex.net/en/base/base1/43"
+    },
+    {
+     "id": "base1-44",
+     "number": "44",
+     "name": "Bulbasaur",
+     "image": "https://assets.tcgdex.net/en/base/base1/44"
+    },
+    {
+     "id": "base1-45",
+     "number": "45",
+     "name": "Caterpie",
+     "image": "https://assets.tcgdex.net/en/base/base1/45"
+    },
+    {
+     "id": "base1-46",
+     "number": "46",
+     "name": "Charmander",
+     "image": "https://assets.tcgdex.net/en/base/base1/46"
+    },
+    {
+     "id": "base1-47",
+     "number": "47",
+     "name": "Diglett",
+     "image": "https://assets.tcgdex.net/en/base/base1/47"
+    },
+    {
+     "id": "base1-48",
+     "number": "48",
+     "name": "Doduo",
+     "image": "https://assets.tcgdex.net/en/base/base1/48"
+    },
+    {
+     "id": "base1-49",
+     "number": "49",
+     "name": "Drowzee",
+     "image": "https://assets.tcgdex.net/en/base/base1/49"
+    },
+    {
+     "id": "base1-50",
+     "number": "50",
+     "name": "Gastly",
+     "image": "https://assets.tcgdex.net/en/base/base1/50"
+    },
+    {
+     "id": "base1-51",
+     "number": "51",
+     "name": "Koffing",
+     "image": "https://assets.tcgdex.net/en/base/base1/51"
+    },
+    {
+     "id": "base1-52",
+     "number": "52",
+     "name": "Machop",
+     "image": "https://assets.tcgdex.net/en/base/base1/52"
+    },
+    {
+     "id": "base1-53",
+     "number": "53",
+     "name": "Magnemite",
+     "image": "https://assets.tcgdex.net/en/base/base1/53"
+    },
+    {
+     "id": "base1-54",
+     "number": "54",
+     "name": "Metapod",
+     "image": "https://assets.tcgdex.net/en/base/base1/54"
+    },
+    {
+     "id": "base1-55",
+     "number": "55",
+     "name": "Nidoran♂",
+     "image": "https://assets.tcgdex.net/en/base/base1/55"
+    },
+    {
+     "id": "base1-56",
+     "number": "56",
+     "name": "Onix",
+     "image": "https://assets.tcgdex.net/en/base/base1/56"
+    },
+    {
+     "id": "base1-57",
+     "number": "57",
+     "name": "Pidgey",
+     "image": "https://assets.tcgdex.net/en/base/base1/57"
+    },
+    {
+     "id": "base1-58",
+     "number": "58",
+     "name": "Pikachu",
+     "image": "https://assets.tcgdex.net/en/base/base1/58"
+    },
+    {
+     "id": "base1-59",
+     "number": "59",
+     "name": "Poliwag",
+     "image": "https://assets.tcgdex.net/en/base/base1/59"
+    },
+    {
+     "id": "base1-60",
+     "number": "60",
+     "name": "Ponyta",
+     "image": "https://assets.tcgdex.net/en/base/base1/60"
+    },
+    {
+     "id": "base1-61",
+     "number": "61",
+     "name": "Rattata",
+     "image": "https://assets.tcgdex.net/en/base/base1/61"
+    },
+    {
+     "id": "base1-62",
+     "number": "62",
+     "name": "Sandshrew",
+     "image": "https://assets.tcgdex.net/en/base/base1/62"
+    },
+    {
+     "id": "base1-63",
+     "number": "63",
+     "name": "Squirtle",
+     "image": "https://assets.tcgdex.net/en/base/base1/63"
+    },
+    {
+     "id": "base1-64",
+     "number": "64",
+     "name": "Starmie",
+     "image": "https://assets.tcgdex.net/en/base/base1/64"
+    },
+    {
+     "id": "base1-65",
+     "number": "65",
+     "name": "Staryu",
+     "image": "https://assets.tcgdex.net/en/base/base1/65"
+    },
+    {
+     "id": "base1-66",
+     "number": "66",
+     "name": "Tangela",
+     "image": "https://assets.tcgdex.net/en/base/base1/66"
+    },
+    {
+     "id": "base1-67",
+     "number": "67",
+     "name": "Voltorb",
+     "image": "https://assets.tcgdex.net/en/base/base1/67"
+    },
+    {
+     "id": "base1-68",
+     "number": "68",
+     "name": "Vulpix",
+     "image": "https://assets.tcgdex.net/en/base/base1/68"
+    },
+    {
+     "id": "base1-69",
+     "number": "69",
+     "name": "Weedle",
+     "image": "https://assets.tcgdex.net/en/base/base1/69"
+    },
+    {
+     "id": "base1-70",
+     "number": "70",
+     "name": "Clefairy Doll",
+     "image": "https://assets.tcgdex.net/en/base/base1/70"
+    },
+    {
+     "id": "base1-71",
+     "number": "71",
+     "name": "Computer Search",
+     "image": "https://assets.tcgdex.net/en/base/base1/71"
+    },
+    {
+     "id": "base1-72",
+     "number": "72",
+     "name": "Devolution Spray",
+     "image": "https://assets.tcgdex.net/en/base/base1/72"
+    },
+    {
+     "id": "base1-73",
+     "number": "73",
+     "name": "Impostor Professor Oak",
+     "image": "https://assets.tcgdex.net/en/base/base1/73"
+    },
+    {
+     "id": "base1-74",
+     "number": "74",
+     "name": "Item Finder",
+     "image": "https://assets.tcgdex.net/en/base/base1/74"
+    },
+    {
+     "id": "base1-75",
+     "number": "75",
+     "name": "Lass",
+     "image": "https://assets.tcgdex.net/en/base/base1/75"
+    },
+    {
+     "id": "base1-76",
+     "number": "76",
+     "name": "Pokémon Breeder",
+     "image": "https://assets.tcgdex.net/en/base/base1/76"
+    },
+    {
+     "id": "base1-77",
+     "number": "77",
+     "name": "Pokémon Trader",
+     "image": "https://assets.tcgdex.net/en/base/base1/77"
+    },
+    {
+     "id": "base1-78",
+     "number": "78",
+     "name": "Scoop Up",
+     "image": "https://assets.tcgdex.net/en/base/base1/78"
+    },
+    {
+     "id": "base1-79",
+     "number": "79",
+     "name": "Super Energy Removal",
+     "image": "https://assets.tcgdex.net/en/base/base1/79"
+    },
+    {
+     "id": "base1-80",
+     "number": "80",
+     "name": "Defender",
+     "image": "https://assets.tcgdex.net/en/base/base1/80"
+    },
+    {
+     "id": "base1-81",
+     "number": "81",
+     "name": "Energy Retrieval",
+     "image": "https://assets.tcgdex.net/en/base/base1/81"
+    },
+    {
+     "id": "base1-82",
+     "number": "82",
+     "name": "Full Heal",
+     "image": "https://assets.tcgdex.net/en/base/base1/82"
+    },
+    {
+     "id": "base1-83",
+     "number": "83",
+     "name": "Maintenance",
+     "image": "https://assets.tcgdex.net/en/base/base1/83"
+    },
+    {
+     "id": "base1-84",
+     "number": "84",
+     "name": "PlusPower",
+     "image": "https://assets.tcgdex.net/en/base/base1/84"
+    },
+    {
+     "id": "base1-85",
+     "number": "85",
+     "name": "Pokémon Center",
+     "image": "https://assets.tcgdex.net/en/base/base1/85"
+    },
+    {
+     "id": "base1-86",
+     "number": "86",
+     "name": "Pokémon Flute",
+     "image": "https://assets.tcgdex.net/en/base/base1/86"
+    },
+    {
+     "id": "base1-87",
+     "number": "87",
+     "name": "Pokédex",
+     "image": "https://assets.tcgdex.net/en/base/base1/87"
+    },
+    {
+     "id": "base1-88",
+     "number": "88",
+     "name": "Professor Oak",
+     "image": "https://assets.tcgdex.net/en/base/base1/88"
+    },
+    {
+     "id": "base1-89",
+     "number": "89",
+     "name": "Revive",
+     "image": "https://assets.tcgdex.net/en/base/base1/89"
+    },
+    {
+     "id": "base1-90",
+     "number": "90",
+     "name": "Super Potion",
+     "image": "https://assets.tcgdex.net/en/base/base1/90"
+    },
+    {
+     "id": "base1-91",
+     "number": "91",
+     "name": "Bill",
+     "image": "https://assets.tcgdex.net/en/base/base1/91"
+    },
+    {
+     "id": "base1-92",
+     "number": "92",
+     "name": "Energy Removal",
+     "image": "https://assets.tcgdex.net/en/base/base1/92"
+    },
+    {
+     "id": "base1-93",
+     "number": "93",
+     "name": "Gust of Wind",
+     "image": "https://assets.tcgdex.net/en/base/base1/93"
+    },
+    {
+     "id": "base1-94",
+     "number": "94",
+     "name": "Potion",
+     "image": "https://assets.tcgdex.net/en/base/base1/94"
+    },
+    {
+     "id": "base1-95",
+     "number": "95",
+     "name": "Switch",
+     "image": "https://assets.tcgdex.net/en/base/base1/95"
+    },
+    {
+     "id": "base1-96",
+     "number": "96",
+     "name": "Double Colorless Energy",
+     "image": "https://assets.tcgdex.net/en/base/base1/96"
+    },
+    {
+     "id": "base1-97",
+     "number": "97",
+     "name": "Fighting Energy",
+     "image": "https://assets.tcgdex.net/en/base/base1/97"
+    },
+    {
+     "id": "base1-98",
+     "number": "98",
+     "name": "Fire Energy",
+     "image": "https://assets.tcgdex.net/en/base/base1/98"
+    },
+    {
+     "id": "base1-99",
+     "number": "99",
+     "name": "Grass Energy",
+     "image": "https://assets.tcgdex.net/en/base/base1/99"
+    },
+    {
+     "id": "base1-100",
+     "number": "100",
+     "name": "Lightning Energy",
+     "image": "https://assets.tcgdex.net/en/base/base1/100"
+    },
+    {
+     "id": "base1-101",
+     "number": "101",
+     "name": "Psychic Energy",
+     "image": "https://assets.tcgdex.net/en/base/base1/101"
+    },
+    {
+     "id": "base1-102",
+     "number": "102",
+     "name": "Water Energy",
+     "image": "https://assets.tcgdex.net/en/base/base1/102"
+    }
+   ]
+  },
+  {
+   "id": "base2",
+   "name": "Jungle",
+   "series": "Base",
+   "release": "1999-06-16",
+   "official": 64,
+   "total": 64,
+   "cards": [
+    {
+     "id": "base2-1",
+     "number": "1",
+     "name": "Clefable",
+     "image": "https://assets.tcgdex.net/en/base/base2/1"
+    },
+    {
+     "id": "base2-2",
+     "number": "2",
+     "name": "Electrode",
+     "image": "https://assets.tcgdex.net/en/base/base2/2"
+    },
+    {
+     "id": "base2-3",
+     "number": "3",
+     "name": "Flareon",
+     "image": "https://assets.tcgdex.net/en/base/base2/3"
+    },
+    {
+     "id": "base2-4",
+     "number": "4",
+     "name": "Jolteon",
+     "image": "https://assets.tcgdex.net/en/base/base2/4"
+    },
+    {
+     "id": "base2-5",
+     "number": "5",
+     "name": "Kangaskhan",
+     "image": "https://assets.tcgdex.net/en/base/base2/5"
+    },
+    {
+     "id": "base2-6",
+     "number": "6",
+     "name": "Mr. Mime",
+     "image": "https://assets.tcgdex.net/en/base/base2/6"
+    },
+    {
+     "id": "base2-7",
+     "number": "7",
+     "name": "Nidoqueen",
+     "image": "https://assets.tcgdex.net/en/base/base2/7"
+    },
+    {
+     "id": "base2-8",
+     "number": "8",
+     "name": "Pidgeot",
+     "image": "https://assets.tcgdex.net/en/base/base2/8"
+    },
+    {
+     "id": "base2-9",
+     "number": "9",
+     "name": "Pinsir",
+     "image": "https://assets.tcgdex.net/en/base/base2/9"
+    },
+    {
+     "id": "base2-10",
+     "number": "10",
+     "name": "Scyther",
+     "image": "https://assets.tcgdex.net/en/base/base2/10"
+    },
+    {
+     "id": "base2-11",
+     "number": "11",
+     "name": "Snorlax",
+     "image": "https://assets.tcgdex.net/en/base/base2/11"
+    },
+    {
+     "id": "base2-12",
+     "number": "12",
+     "name": "Vaporeon",
+     "image": "https://assets.tcgdex.net/en/base/base2/12"
+    },
+    {
+     "id": "base2-13",
+     "number": "13",
+     "name": "Venomoth",
+     "image": "https://assets.tcgdex.net/en/base/base2/13"
+    },
+    {
+     "id": "base2-14",
+     "number": "14",
+     "name": "Victreebel",
+     "image": "https://assets.tcgdex.net/en/base/base2/14"
+    },
+    {
+     "id": "base2-15",
+     "number": "15",
+     "name": "Vileplume",
+     "image": "https://assets.tcgdex.net/en/base/base2/15"
+    },
+    {
+     "id": "base2-16",
+     "number": "16",
+     "name": "Wigglytuff",
+     "image": "https://assets.tcgdex.net/en/base/base2/16"
+    },
+    {
+     "id": "base2-17",
+     "number": "17",
+     "name": "Clefable",
+     "image": "https://assets.tcgdex.net/en/base/base2/17"
+    },
+    {
+     "id": "base2-18",
+     "number": "18",
+     "name": "Electrode",
+     "image": "https://assets.tcgdex.net/en/base/base2/18"
+    },
+    {
+     "id": "base2-19",
+     "number": "19",
+     "name": "Flareon",
+     "image": "https://assets.tcgdex.net/en/base/base2/19"
+    },
+    {
+     "id": "base2-20",
+     "number": "20",
+     "name": "Jolteon",
+     "image": "https://assets.tcgdex.net/en/base/base2/20"
+    },
+    {
+     "id": "base2-21",
+     "number": "21",
+     "name": "Kangaskhan",
+     "image": "https://assets.tcgdex.net/en/base/base2/21"
+    },
+    {
+     "id": "base2-22",
+     "number": "22",
+     "name": "Mr. Mime",
+     "image": "https://assets.tcgdex.net/en/base/base2/22"
+    },
+    {
+     "id": "base2-23",
+     "number": "23",
+     "name": "Nidoqueen",
+     "image": "https://assets.tcgdex.net/en/base/base2/23"
+    },
+    {
+     "id": "base2-24",
+     "number": "24",
+     "name": "Pidgeot",
+     "image": "https://assets.tcgdex.net/en/base/base2/24"
+    },
+    {
+     "id": "base2-25",
+     "number": "25",
+     "name": "Pinsir",
+     "image": "https://assets.tcgdex.net/en/base/base2/25"
+    },
+    {
+     "id": "base2-26",
+     "number": "26",
+     "name": "Scyther",
+     "image": "https://assets.tcgdex.net/en/base/base2/26"
+    },
+    {
+     "id": "base2-27",
+     "number": "27",
+     "name": "Snorlax",
+     "image": "https://assets.tcgdex.net/en/base/base2/27"
+    },
+    {
+     "id": "base2-28",
+     "number": "28",
+     "name": "Vaporeon",
+     "image": "https://assets.tcgdex.net/en/base/base2/28"
+    },
+    {
+     "id": "base2-29",
+     "number": "29",
+     "name": "Venomoth",
+     "image": "https://assets.tcgdex.net/en/base/base2/29"
+    },
+    {
+     "id": "base2-30",
+     "number": "30",
+     "name": "Victreebel",
+     "image": "https://assets.tcgdex.net/en/base/base2/30"
+    },
+    {
+     "id": "base2-31",
+     "number": "31",
+     "name": "Vileplume",
+     "image": "https://assets.tcgdex.net/en/base/base2/31"
+    },
+    {
+     "id": "base2-32",
+     "number": "32",
+     "name": "Wigglytuff",
+     "image": "https://assets.tcgdex.net/en/base/base2/32"
+    },
+    {
+     "id": "base2-33",
+     "number": "33",
+     "name": "Butterfree",
+     "image": "https://assets.tcgdex.net/en/base/base2/33"
+    },
+    {
+     "id": "base2-34",
+     "number": "34",
+     "name": "Dodrio",
+     "image": "https://assets.tcgdex.net/en/base/base2/34"
+    },
+    {
+     "id": "base2-35",
+     "number": "35",
+     "name": "Exeggutor",
+     "image": "https://assets.tcgdex.net/en/base/base2/35"
+    },
+    {
+     "id": "base2-36",
+     "number": "36",
+     "name": "Fearow",
+     "image": "https://assets.tcgdex.net/en/base/base2/36"
+    },
+    {
+     "id": "base2-37",
+     "number": "37",
+     "name": "Gloom",
+     "image": "https://assets.tcgdex.net/en/base/base2/37"
+    },
+    {
+     "id": "base2-38",
+     "number": "38",
+     "name": "Lickitung",
+     "image": "https://assets.tcgdex.net/en/base/base2/38"
+    },
+    {
+     "id": "base2-39",
+     "number": "39",
+     "name": "Marowak",
+     "image": "https://assets.tcgdex.net/en/base/base2/39"
+    },
+    {
+     "id": "base2-40",
+     "number": "40",
+     "name": "Nidorina",
+     "image": "https://assets.tcgdex.net/en/base/base2/40"
+    },
+    {
+     "id": "base2-41",
+     "number": "41",
+     "name": "Parasect",
+     "image": "https://assets.tcgdex.net/en/base/base2/41"
+    },
+    {
+     "id": "base2-42",
+     "number": "42",
+     "name": "Persian",
+     "image": "https://assets.tcgdex.net/en/base/base2/42"
+    },
+    {
+     "id": "base2-43",
+     "number": "43",
+     "name": "Primeape",
+     "image": "https://assets.tcgdex.net/en/base/base2/43"
+    },
+    {
+     "id": "base2-44",
+     "number": "44",
+     "name": "Rapidash",
+     "image": "https://assets.tcgdex.net/en/base/base2/44"
+    },
+    {
+     "id": "base2-45",
+     "number": "45",
+     "name": "Rhydon",
+     "image": "https://assets.tcgdex.net/en/base/base2/45"
+    },
+    {
+     "id": "base2-46",
+     "number": "46",
+     "name": "Seaking",
+     "image": "https://assets.tcgdex.net/en/base/base2/46"
+    },
+    {
+     "id": "base2-47",
+     "number": "47",
+     "name": "Tauros",
+     "image": "https://assets.tcgdex.net/en/base/base2/47"
+    },
+    {
+     "id": "base2-48",
+     "number": "48",
+     "name": "Weepinbell",
+     "image": "https://assets.tcgdex.net/en/base/base2/48"
+    },
+    {
+     "id": "base2-49",
+     "number": "49",
+     "name": "Bellsprout",
+     "image": "https://assets.tcgdex.net/en/base/base2/49"
+    },
+    {
+     "id": "base2-50",
+     "number": "50",
+     "name": "Cubone",
+     "image": "https://assets.tcgdex.net/en/base/base2/50"
+    },
+    {
+     "id": "base2-51",
+     "number": "51",
+     "name": "Eevee",
+     "image": "https://assets.tcgdex.net/en/base/base2/51"
+    },
+    {
+     "id": "base2-52",
+     "number": "52",
+     "name": "Exeggcute",
+     "image": "https://assets.tcgdex.net/en/base/base2/52"
+    },
+    {
+     "id": "base2-53",
+     "number": "53",
+     "name": "Goldeen",
+     "image": "https://assets.tcgdex.net/en/base/base2/53"
+    },
+    {
+     "id": "base2-54",
+     "number": "54",
+     "name": "Jigglypuff",
+     "image": "https://assets.tcgdex.net/en/base/base2/54"
+    },
+    {
+     "id": "base2-55",
+     "number": "55",
+     "name": "Mankey",
+     "image": "https://assets.tcgdex.net/en/base/base2/55"
+    },
+    {
+     "id": "base2-56",
+     "number": "56",
+     "name": "Meowth",
+     "image": "https://assets.tcgdex.net/en/base/base2/56"
+    },
+    {
+     "id": "base2-57",
+     "number": "57",
+     "name": "Nidoran♀",
+     "image": "https://assets.tcgdex.net/en/base/base2/57"
+    },
+    {
+     "id": "base2-58",
+     "number": "58",
+     "name": "Oddish",
+     "image": "https://assets.tcgdex.net/en/base/base2/58"
+    },
+    {
+     "id": "base2-59",
+     "number": "59",
+     "name": "Paras",
+     "image": "https://assets.tcgdex.net/en/base/base2/59"
+    },
+    {
+     "id": "base2-60",
+     "number": "60",
+     "name": "Pikachu",
+     "image": "https://assets.tcgdex.net/en/base/base2/60"
+    },
+    {
+     "id": "base2-61",
+     "number": "61",
+     "name": "Rhyhorn",
+     "image": "https://assets.tcgdex.net/en/base/base2/61"
+    },
+    {
+     "id": "base2-62",
+     "number": "62",
+     "name": "Spearow",
+     "image": "https://assets.tcgdex.net/en/base/base2/62"
+    },
+    {
+     "id": "base2-63",
+     "number": "63",
+     "name": "Venonat",
+     "image": "https://assets.tcgdex.net/en/base/base2/63"
+    },
+    {
+     "id": "base2-64",
+     "number": "64",
+     "name": "Poké Ball",
+     "image": "https://assets.tcgdex.net/en/base/base2/64"
+    }
+   ]
+  },
+  {
+   "id": "base3",
+   "name": "Fossil",
+   "series": "Base",
+   "release": "1999-10-10",
+   "official": 62,
+   "total": 62,
+   "cards": [
+    {
+     "id": "base3-1",
+     "number": "1",
+     "name": "Aerodactyl",
+     "image": "https://assets.tcgdex.net/en/base/base3/1"
+    },
+    {
+     "id": "base3-2",
+     "number": "2",
+     "name": "Articuno",
+     "image": "https://assets.tcgdex.net/en/base/base3/2"
+    },
+    {
+     "id": "base3-3",
+     "number": "3",
+     "name": "Ditto",
+     "image": "https://assets.tcgdex.net/en/base/base3/3"
+    },
+    {
+     "id": "base3-4",
+     "number": "4",
+     "name": "Dragonite",
+     "image": "https://assets.tcgdex.net/en/base/base3/4"
+    },
+    {
+     "id": "base3-5",
+     "number": "5",
+     "name": "Gengar",
+     "image": "https://assets.tcgdex.net/en/base/base3/5"
+    },
+    {
+     "id": "base3-6",
+     "number": "6",
+     "name": "Haunter",
+     "image": "https://assets.tcgdex.net/en/base/base3/6"
+    },
+    {
+     "id": "base3-7",
+     "number": "7",
+     "name": "Hitmonlee",
+     "image": "https://assets.tcgdex.net/en/base/base3/7"
+    },
+    {
+     "id": "base3-8",
+     "number": "8",
+     "name": "Hypno",
+     "image": "https://assets.tcgdex.net/en/base/base3/8"
+    },
+    {
+     "id": "base3-9",
+     "number": "9",
+     "name": "Kabutops",
+     "image": "https://assets.tcgdex.net/en/base/base3/9"
+    },
+    {
+     "id": "base3-10",
+     "number": "10",
+     "name": "Lapras",
+     "image": "https://assets.tcgdex.net/en/base/base3/10"
+    },
+    {
+     "id": "base3-11",
+     "number": "11",
+     "name": "Magneton",
+     "image": "https://assets.tcgdex.net/en/base/base3/11"
+    },
+    {
+     "id": "base3-12",
+     "number": "12",
+     "name": "Moltres",
+     "image": "https://assets.tcgdex.net/en/base/base3/12"
+    },
+    {
+     "id": "base3-13",
+     "number": "13",
+     "name": "Muk",
+     "image": "https://assets.tcgdex.net/en/base/base3/13"
+    },
+    {
+     "id": "base3-14",
+     "number": "14",
+     "name": "Raichu",
+     "image": "https://assets.tcgdex.net/en/base/base3/14"
+    },
+    {
+     "id": "base3-15",
+     "number": "15",
+     "name": "Zapdos",
+     "image": "https://assets.tcgdex.net/en/base/base3/15"
+    },
+    {
+     "id": "base3-16",
+     "number": "16",
+     "name": "Aerodactyl",
+     "image": "https://assets.tcgdex.net/en/base/base3/16"
+    },
+    {
+     "id": "base3-17",
+     "number": "17",
+     "name": "Articuno",
+     "image": "https://assets.tcgdex.net/en/base/base3/17"
+    },
+    {
+     "id": "base3-18",
+     "number": "18",
+     "name": "Ditto",
+     "image": "https://assets.tcgdex.net/en/base/base3/18"
+    },
+    {
+     "id": "base3-19",
+     "number": "19",
+     "name": "Dragonite",
+     "image": "https://assets.tcgdex.net/en/base/base3/19"
+    },
+    {
+     "id": "base3-20",
+     "number": "20",
+     "name": "Gengar",
+     "image": "https://assets.tcgdex.net/en/base/base3/20"
+    },
+    {
+     "id": "base3-21",
+     "number": "21",
+     "name": "Haunter",
+     "image": "https://assets.tcgdex.net/en/base/base3/21"
+    },
+    {
+     "id": "base3-22",
+     "number": "22",
+     "name": "Hitmonlee",
+     "image": "https://assets.tcgdex.net/en/base/base3/22"
+    },
+    {
+     "id": "base3-23",
+     "number": "23",
+     "name": "Hypno",
+     "image": "https://assets.tcgdex.net/en/base/base3/23"
+    },
+    {
+     "id": "base3-24",
+     "number": "24",
+     "name": "Kabutops",
+     "image": "https://assets.tcgdex.net/en/base/base3/24"
+    },
+    {
+     "id": "base3-25",
+     "number": "25",
+     "name": "Lapras",
+     "image": "https://assets.tcgdex.net/en/base/base3/25"
+    },
+    {
+     "id": "base3-26",
+     "number": "26",
+     "name": "Magneton",
+     "image": "https://assets.tcgdex.net/en/base/base3/26"
+    },
+    {
+     "id": "base3-27",
+     "number": "27",
+     "name": "Moltres",
+     "image": "https://assets.tcgdex.net/en/base/base3/27"
+    },
+    {
+     "id": "base3-28",
+     "number": "28",
+     "name": "Muk",
+     "image": "https://assets.tcgdex.net/en/base/base3/28"
+    },
+    {
+     "id": "base3-29",
+     "number": "29",
+     "name": "Raichu",
+     "image": "https://assets.tcgdex.net/en/base/base3/29"
+    },
+    {
+     "id": "base3-30",
+     "number": "30",
+     "name": "Zapdos",
+     "image": "https://assets.tcgdex.net/en/base/base3/30"
+    },
+    {
+     "id": "base3-31",
+     "number": "31",
+     "name": "Arbok",
+     "image": "https://assets.tcgdex.net/en/base/base3/31"
+    },
+    {
+     "id": "base3-32",
+     "number": "32",
+     "name": "Cloyster",
+     "image": "https://assets.tcgdex.net/en/base/base3/32"
+    },
+    {
+     "id": "base3-33",
+     "number": "33",
+     "name": "Gastly",
+     "image": "https://assets.tcgdex.net/en/base/base3/33"
+    },
+    {
+     "id": "base3-34",
+     "number": "34",
+     "name": "Golbat",
+     "image": "https://assets.tcgdex.net/en/base/base3/34"
+    },
+    {
+     "id": "base3-35",
+     "number": "35",
+     "name": "Golduck",
+     "image": "https://assets.tcgdex.net/en/base/base3/35"
+    },
+    {
+     "id": "base3-36",
+     "number": "36",
+     "name": "Golem",
+     "image": "https://assets.tcgdex.net/en/base/base3/36"
+    },
+    {
+     "id": "base3-37",
+     "number": "37",
+     "name": "Graveler",
+     "image": "https://assets.tcgdex.net/en/base/base3/37"
+    },
+    {
+     "id": "base3-38",
+     "number": "38",
+     "name": "Kingler",
+     "image": "https://assets.tcgdex.net/en/base/base3/38"
+    },
+    {
+     "id": "base3-39",
+     "number": "39",
+     "name": "Magmar",
+     "image": "https://assets.tcgdex.net/en/base/base3/39"
+    },
+    {
+     "id": "base3-40",
+     "number": "40",
+     "name": "Omastar",
+     "image": "https://assets.tcgdex.net/en/base/base3/40"
+    },
+    {
+     "id": "base3-41",
+     "number": "41",
+     "name": "Sandslash",
+     "image": "https://assets.tcgdex.net/en/base/base3/41"
+    },
+    {
+     "id": "base3-42",
+     "number": "42",
+     "name": "Seadra",
+     "image": "https://assets.tcgdex.net/en/base/base3/42"
+    },
+    {
+     "id": "base3-43",
+     "number": "43",
+     "name": "Slowbro",
+     "image": "https://assets.tcgdex.net/en/base/base3/43"
+    },
+    {
+     "id": "base3-44",
+     "number": "44",
+     "name": "Tentacruel",
+     "image": "https://assets.tcgdex.net/en/base/base3/44"
+    },
+    {
+     "id": "base3-45",
+     "number": "45",
+     "name": "Weezing",
+     "image": "https://assets.tcgdex.net/en/base/base3/45"
+    },
+    {
+     "id": "base3-46",
+     "number": "46",
+     "name": "Ekans",
+     "image": "https://assets.tcgdex.net/en/base/base3/46"
+    },
+    {
+     "id": "base3-47",
+     "number": "47",
+     "name": "Geodude",
+     "image": "https://assets.tcgdex.net/en/base/base3/47"
+    },
+    {
+     "id": "base3-48",
+     "number": "48",
+     "name": "Grimer",
+     "image": "https://assets.tcgdex.net/en/base/base3/48"
+    },
+    {
+     "id": "base3-49",
+     "number": "49",
+     "name": "Horsea",
+     "image": "https://assets.tcgdex.net/en/base/base3/49"
+    },
+    {
+     "id": "base3-50",
+     "number": "50",
+     "name": "Kabuto",
+     "image": "https://assets.tcgdex.net/en/base/base3/50"
+    },
+    {
+     "id": "base3-51",
+     "number": "51",
+     "name": "Krabby",
+     "image": "https://assets.tcgdex.net/en/base/base3/51"
+    },
+    {
+     "id": "base3-52",
+     "number": "52",
+     "name": "Omanyte",
+     "image": "https://assets.tcgdex.net/en/base/base3/52"
+    },
+    {
+     "id": "base3-53",
+     "number": "53",
+     "name": "Psyduck",
+     "image": "https://assets.tcgdex.net/en/base/base3/53"
+    },
+    {
+     "id": "base3-54",
+     "number": "54",
+     "name": "Shellder",
+     "image": "https://assets.tcgdex.net/en/base/base3/54"
+    },
+    {
+     "id": "base3-55",
+     "number": "55",
+     "name": "Slowpoke",
+     "image": "https://assets.tcgdex.net/en/base/base3/55"
+    },
+    {
+     "id": "base3-56",
+     "number": "56",
+     "name": "Tentacool",
+     "image": "https://assets.tcgdex.net/en/base/base3/56"
+    },
+    {
+     "id": "base3-57",
+     "number": "57",
+     "name": "Zubat",
+     "image": "https://assets.tcgdex.net/en/base/base3/57"
+    },
+    {
+     "id": "base3-58",
+     "number": "58",
+     "name": "Mr. Fuji",
+     "image": "https://assets.tcgdex.net/en/base/base3/58"
+    },
+    {
+     "id": "base3-59",
+     "number": "59",
+     "name": "Energy Search",
+     "image": "https://assets.tcgdex.net/en/base/base3/59"
+    },
+    {
+     "id": "base3-60",
+     "number": "60",
+     "name": "Gambler",
+     "image": "https://assets.tcgdex.net/en/base/base3/60"
+    },
+    {
+     "id": "base3-61",
+     "number": "61",
+     "name": "Recycle",
+     "image": "https://assets.tcgdex.net/en/base/base3/61"
+    },
+    {
+     "id": "base3-62",
+     "number": "62",
+     "name": "Mysterious Fossil",
+     "image": "https://assets.tcgdex.net/en/base/base3/62"
+    }
+   ]
+  },
+  {
+   "id": "neo1",
+   "name": "Neo Genesis",
+   "series": "Neo",
+   "release": "2000-12-16",
+   "official": 111,
+   "total": 111,
+   "cards": [
+    {
+     "id": "neo1-1",
+     "number": "1",
+     "name": "Ampharos",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/1"
+    },
+    {
+     "id": "neo1-2",
+     "number": "2",
+     "name": "Azumarill",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/2"
+    },
+    {
+     "id": "neo1-3",
+     "number": "3",
+     "name": "Bellossom",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/3"
+    },
+    {
+     "id": "neo1-4",
+     "number": "4",
+     "name": "Feraligatr",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/4"
+    },
+    {
+     "id": "neo1-5",
+     "number": "5",
+     "name": "Feraligatr",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/5"
+    },
+    {
+     "id": "neo1-6",
+     "number": "6",
+     "name": "Heracross",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/6"
+    },
+    {
+     "id": "neo1-7",
+     "number": "7",
+     "name": "Jumpluff",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/7"
+    },
+    {
+     "id": "neo1-8",
+     "number": "8",
+     "name": "Kingdra",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/8"
+    },
+    {
+     "id": "neo1-9",
+     "number": "9",
+     "name": "Lugia",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/9"
+    },
+    {
+     "id": "neo1-10",
+     "number": "10",
+     "name": "Meganium",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/10"
+    },
+    {
+     "id": "neo1-11",
+     "number": "11",
+     "name": "Meganium",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/11"
+    },
+    {
+     "id": "neo1-12",
+     "number": "12",
+     "name": "Pichu",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/12"
+    },
+    {
+     "id": "neo1-13",
+     "number": "13",
+     "name": "Skarmory",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/13"
+    },
+    {
+     "id": "neo1-14",
+     "number": "14",
+     "name": "Slowking",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/14"
+    },
+    {
+     "id": "neo1-15",
+     "number": "15",
+     "name": "Steelix",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/15"
+    },
+    {
+     "id": "neo1-16",
+     "number": "16",
+     "name": "Togetic",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/16"
+    },
+    {
+     "id": "neo1-17",
+     "number": "17",
+     "name": "Typhlosion",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/17"
+    },
+    {
+     "id": "neo1-18",
+     "number": "18",
+     "name": "Typhlosion",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/18"
+    },
+    {
+     "id": "neo1-19",
+     "number": "19",
+     "name": "Metal Energy",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/19"
+    },
+    {
+     "id": "neo1-20",
+     "number": "20",
+     "name": "Cleffa",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/20"
+    },
+    {
+     "id": "neo1-21",
+     "number": "21",
+     "name": "Donphan",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/21"
+    },
+    {
+     "id": "neo1-22",
+     "number": "22",
+     "name": "Elekid",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/22"
+    },
+    {
+     "id": "neo1-23",
+     "number": "23",
+     "name": "Magby",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/23"
+    },
+    {
+     "id": "neo1-24",
+     "number": "24",
+     "name": "Murkrow",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/24"
+    },
+    {
+     "id": "neo1-25",
+     "number": "25",
+     "name": "Sneasel",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/25"
+    },
+    {
+     "id": "neo1-26",
+     "number": "26",
+     "name": "Aipom",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/26"
+    },
+    {
+     "id": "neo1-27",
+     "number": "27",
+     "name": "Ariados",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/27"
+    },
+    {
+     "id": "neo1-28",
+     "number": "28",
+     "name": "Bayleef",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/28"
+    },
+    {
+     "id": "neo1-29",
+     "number": "29",
+     "name": "Bayleef",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/29"
+    },
+    {
+     "id": "neo1-30",
+     "number": "30",
+     "name": "Clefairy",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/30"
+    },
+    {
+     "id": "neo1-31",
+     "number": "31",
+     "name": "Croconaw",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/31"
+    },
+    {
+     "id": "neo1-32",
+     "number": "32",
+     "name": "Croconaw",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/32"
+    },
+    {
+     "id": "neo1-33",
+     "number": "33",
+     "name": "Electabuzz",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/33"
+    },
+    {
+     "id": "neo1-34",
+     "number": "34",
+     "name": "Flaaffy",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/34"
+    },
+    {
+     "id": "neo1-35",
+     "number": "35",
+     "name": "Furret",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/35"
+    },
+    {
+     "id": "neo1-36",
+     "number": "36",
+     "name": "Gloom",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/36"
+    },
+    {
+     "id": "neo1-37",
+     "number": "37",
+     "name": "Granbull",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/37"
+    },
+    {
+     "id": "neo1-38",
+     "number": "38",
+     "name": "Lanturn",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/38"
+    },
+    {
+     "id": "neo1-39",
+     "number": "39",
+     "name": "Ledian",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/39"
+    },
+    {
+     "id": "neo1-40",
+     "number": "40",
+     "name": "Magmar",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/40"
+    },
+    {
+     "id": "neo1-41",
+     "number": "41",
+     "name": "Miltank",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/41"
+    },
+    {
+     "id": "neo1-42",
+     "number": "42",
+     "name": "Noctowl",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/42"
+    },
+    {
+     "id": "neo1-43",
+     "number": "43",
+     "name": "Phanpy",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/43"
+    },
+    {
+     "id": "neo1-44",
+     "number": "44",
+     "name": "Piloswine",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/44"
+    },
+    {
+     "id": "neo1-45",
+     "number": "45",
+     "name": "Quagsire",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/45"
+    },
+    {
+     "id": "neo1-46",
+     "number": "46",
+     "name": "Quilava",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/46"
+    },
+    {
+     "id": "neo1-47",
+     "number": "47",
+     "name": "Quilava",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/47"
+    },
+    {
+     "id": "neo1-48",
+     "number": "48",
+     "name": "Seadra",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/48"
+    },
+    {
+     "id": "neo1-49",
+     "number": "49",
+     "name": "Skiploom",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/49"
+    },
+    {
+     "id": "neo1-50",
+     "number": "50",
+     "name": "Sunflora",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/50"
+    },
+    {
+     "id": "neo1-51",
+     "number": "51",
+     "name": "Togepi",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/51"
+    },
+    {
+     "id": "neo1-52",
+     "number": "52",
+     "name": "Xatu",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/52"
+    },
+    {
+     "id": "neo1-53",
+     "number": "53",
+     "name": "Chikorita",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/53"
+    },
+    {
+     "id": "neo1-54",
+     "number": "54",
+     "name": "Chikorita",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/54"
+    },
+    {
+     "id": "neo1-55",
+     "number": "55",
+     "name": "Chinchou",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/55"
+    },
+    {
+     "id": "neo1-56",
+     "number": "56",
+     "name": "Cyndaquil",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/56"
+    },
+    {
+     "id": "neo1-57",
+     "number": "57",
+     "name": "Cyndaquil",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/57"
+    },
+    {
+     "id": "neo1-58",
+     "number": "58",
+     "name": "Girafarig",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/58"
+    },
+    {
+     "id": "neo1-59",
+     "number": "59",
+     "name": "Gligar",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/59"
+    },
+    {
+     "id": "neo1-60",
+     "number": "60",
+     "name": "Hoothoot",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/60"
+    },
+    {
+     "id": "neo1-61",
+     "number": "61",
+     "name": "Hoppip",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/61"
+    },
+    {
+     "id": "neo1-62",
+     "number": "62",
+     "name": "Horsea",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/62"
+    },
+    {
+     "id": "neo1-63",
+     "number": "63",
+     "name": "Ledyba",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/63"
+    },
+    {
+     "id": "neo1-64",
+     "number": "64",
+     "name": "Mantine",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/64"
+    },
+    {
+     "id": "neo1-65",
+     "number": "65",
+     "name": "Mareep",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/65"
+    },
+    {
+     "id": "neo1-66",
+     "number": "66",
+     "name": "Marill",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/66"
+    },
+    {
+     "id": "neo1-67",
+     "number": "67",
+     "name": "Natu",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/67"
+    },
+    {
+     "id": "neo1-68",
+     "number": "68",
+     "name": "Oddish",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/68"
+    },
+    {
+     "id": "neo1-69",
+     "number": "69",
+     "name": "Onix",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/69"
+    },
+    {
+     "id": "neo1-70",
+     "number": "70",
+     "name": "Pikachu",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/70"
+    },
+    {
+     "id": "neo1-71",
+     "number": "71",
+     "name": "Sentret",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/71"
+    },
+    {
+     "id": "neo1-72",
+     "number": "72",
+     "name": "Shuckle",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/72"
+    },
+    {
+     "id": "neo1-73",
+     "number": "73",
+     "name": "Slowpoke",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/73"
+    },
+    {
+     "id": "neo1-74",
+     "number": "74",
+     "name": "Snubbull",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/74"
+    },
+    {
+     "id": "neo1-75",
+     "number": "75",
+     "name": "Spinarak",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/75"
+    },
+    {
+     "id": "neo1-76",
+     "number": "76",
+     "name": "Stantler",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/76"
+    },
+    {
+     "id": "neo1-77",
+     "number": "77",
+     "name": "Sudowoodo",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/77"
+    },
+    {
+     "id": "neo1-78",
+     "number": "78",
+     "name": "Sunkern",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/78"
+    },
+    {
+     "id": "neo1-79",
+     "number": "79",
+     "name": "Swinub",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/79"
+    },
+    {
+     "id": "neo1-80",
+     "number": "80",
+     "name": "Totodile",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/80"
+    },
+    {
+     "id": "neo1-81",
+     "number": "81",
+     "name": "Totodile",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/81"
+    },
+    {
+     "id": "neo1-82",
+     "number": "82",
+     "name": "Wooper",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/82"
+    },
+    {
+     "id": "neo1-83",
+     "number": "83",
+     "name": "Arcade Game",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/83"
+    },
+    {
+     "id": "neo1-84",
+     "number": "84",
+     "name": "Ecogym",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/84"
+    },
+    {
+     "id": "neo1-85",
+     "number": "85",
+     "name": "Energy Charge",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/85"
+    },
+    {
+     "id": "neo1-86",
+     "number": "86",
+     "name": "Focus Band",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/86"
+    },
+    {
+     "id": "neo1-87",
+     "number": "87",
+     "name": "Mary",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/87"
+    },
+    {
+     "id": "neo1-88",
+     "number": "88",
+     "name": "PokéGear",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/88"
+    },
+    {
+     "id": "neo1-89",
+     "number": "89",
+     "name": "Super Energy Retrieval",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/89"
+    },
+    {
+     "id": "neo1-90",
+     "number": "90",
+     "name": "Time Capsule",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/90"
+    },
+    {
+     "id": "neo1-91",
+     "number": "91",
+     "name": "Bill's Teleporter",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/91"
+    },
+    {
+     "id": "neo1-92",
+     "number": "92",
+     "name": "Card-Flip Game",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/92"
+    },
+    {
+     "id": "neo1-93",
+     "number": "93",
+     "name": "Gold Berry",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/93"
+    },
+    {
+     "id": "neo1-94",
+     "number": "94",
+     "name": "Miracle Berry",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/94"
+    },
+    {
+     "id": "neo1-95",
+     "number": "95",
+     "name": "New Pokédex",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/95"
+    },
+    {
+     "id": "neo1-96",
+     "number": "96",
+     "name": "Professor Elm",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/96"
+    },
+    {
+     "id": "neo1-97",
+     "number": "97",
+     "name": "Sprout Tower",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/97"
+    },
+    {
+     "id": "neo1-98",
+     "number": "98",
+     "name": "Super Scoop Up",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/98"
+    },
+    {
+     "id": "neo1-99",
+     "number": "99",
+     "name": "Berry",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/99"
+    },
+    {
+     "id": "neo1-100",
+     "number": "100",
+     "name": "Double Gust",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/100"
+    },
+    {
+     "id": "neo1-101",
+     "number": "101",
+     "name": "Moo-Moo Milk",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/101"
+    },
+    {
+     "id": "neo1-102",
+     "number": "102",
+     "name": "Pokémon March",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/102"
+    },
+    {
+     "id": "neo1-103",
+     "number": "103",
+     "name": "Super Rod",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/103"
+    },
+    {
+     "id": "neo1-104",
+     "number": "104",
+     "name": "Darkness Energy",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/104"
+    },
+    {
+     "id": "neo1-105",
+     "number": "105",
+     "name": "Recycle Energy",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/105"
+    },
+    {
+     "id": "neo1-106",
+     "number": "106",
+     "name": "Fighting Energy",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/106"
+    },
+    {
+     "id": "neo1-107",
+     "number": "107",
+     "name": "Fire Energy",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/107"
+    },
+    {
+     "id": "neo1-108",
+     "number": "108",
+     "name": "Grass Energy",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/108"
+    },
+    {
+     "id": "neo1-109",
+     "number": "109",
+     "name": "Lightning Energy",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/109"
+    },
+    {
+     "id": "neo1-110",
+     "number": "110",
+     "name": "Psychic Energy",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/110"
+    },
+    {
+     "id": "neo1-111",
+     "number": "111",
+     "name": "Water Energy",
+     "image": "https://assets.tcgdex.net/en/neo/neo1/111"
+    }
+   ]
+  },
+  {
+   "id": "sv03.5",
+   "name": "151",
+   "series": "Scarlet & Violet",
+   "release": "2023-09-22",
+   "official": 165,
+   "total": 207,
+   "cards": [
+    {
+     "id": "sv03.5-001",
+     "number": "001",
+     "name": "Bulbasaur",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/001"
+    },
+    {
+     "id": "sv03.5-002",
+     "number": "002",
+     "name": "Ivysaur",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/002"
+    },
+    {
+     "id": "sv03.5-003",
+     "number": "003",
+     "name": "Venusaur ex",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/003"
+    },
+    {
+     "id": "sv03.5-004",
+     "number": "004",
+     "name": "Charmander",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/004"
+    },
+    {
+     "id": "sv03.5-005",
+     "number": "005",
+     "name": "Charmeleon",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/005"
+    },
+    {
+     "id": "sv03.5-006",
+     "number": "006",
+     "name": "Charizard ex",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/006"
+    },
+    {
+     "id": "sv03.5-007",
+     "number": "007",
+     "name": "Squirtle",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/007"
+    },
+    {
+     "id": "sv03.5-008",
+     "number": "008",
+     "name": "Wartortle",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/008"
+    },
+    {
+     "id": "sv03.5-009",
+     "number": "009",
+     "name": "Blastoise ex",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/009"
+    },
+    {
+     "id": "sv03.5-010",
+     "number": "010",
+     "name": "Caterpie",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/010"
+    },
+    {
+     "id": "sv03.5-011",
+     "number": "011",
+     "name": "Metapod",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/011"
+    },
+    {
+     "id": "sv03.5-012",
+     "number": "012",
+     "name": "Butterfree",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/012"
+    },
+    {
+     "id": "sv03.5-013",
+     "number": "013",
+     "name": "Weedle",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/013"
+    },
+    {
+     "id": "sv03.5-014",
+     "number": "014",
+     "name": "Kakuna",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/014"
+    },
+    {
+     "id": "sv03.5-015",
+     "number": "015",
+     "name": "Beedrill",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/015"
+    },
+    {
+     "id": "sv03.5-016",
+     "number": "016",
+     "name": "Pidgey",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/016"
+    },
+    {
+     "id": "sv03.5-017",
+     "number": "017",
+     "name": "Pidgeotto",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/017"
+    },
+    {
+     "id": "sv03.5-018",
+     "number": "018",
+     "name": "Pidgeot",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/018"
+    },
+    {
+     "id": "sv03.5-019",
+     "number": "019",
+     "name": "Rattata",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/019"
+    },
+    {
+     "id": "sv03.5-020",
+     "number": "020",
+     "name": "Raticate",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/020"
+    },
+    {
+     "id": "sv03.5-021",
+     "number": "021",
+     "name": "Spearow",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/021"
+    },
+    {
+     "id": "sv03.5-022",
+     "number": "022",
+     "name": "Fearow",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/022"
+    },
+    {
+     "id": "sv03.5-023",
+     "number": "023",
+     "name": "Ekans",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/023"
+    },
+    {
+     "id": "sv03.5-024",
+     "number": "024",
+     "name": "Arbok ex",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/024"
+    },
+    {
+     "id": "sv03.5-025",
+     "number": "025",
+     "name": "Pikachu",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/025"
+    },
+    {
+     "id": "sv03.5-026",
+     "number": "026",
+     "name": "Raichu",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/026"
+    },
+    {
+     "id": "sv03.5-027",
+     "number": "027",
+     "name": "Sandshrew",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/027"
+    },
+    {
+     "id": "sv03.5-028",
+     "number": "028",
+     "name": "Sandslash",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/028"
+    },
+    {
+     "id": "sv03.5-029",
+     "number": "029",
+     "name": "Nidoran♀",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/029"
+    },
+    {
+     "id": "sv03.5-030",
+     "number": "030",
+     "name": "Nidorina",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/030"
+    },
+    {
+     "id": "sv03.5-031",
+     "number": "031",
+     "name": "Nidoqueen",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/031"
+    },
+    {
+     "id": "sv03.5-032",
+     "number": "032",
+     "name": "Nidoran♂",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/032"
+    },
+    {
+     "id": "sv03.5-033",
+     "number": "033",
+     "name": "Nidorino",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/033"
+    },
+    {
+     "id": "sv03.5-034",
+     "number": "034",
+     "name": "Nidoking",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/034"
+    },
+    {
+     "id": "sv03.5-035",
+     "number": "035",
+     "name": "Clefairy",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/035"
+    },
+    {
+     "id": "sv03.5-036",
+     "number": "036",
+     "name": "Clefable",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/036"
+    },
+    {
+     "id": "sv03.5-037",
+     "number": "037",
+     "name": "Vulpix",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/037"
+    },
+    {
+     "id": "sv03.5-038",
+     "number": "038",
+     "name": "Ninetales ex",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/038"
+    },
+    {
+     "id": "sv03.5-039",
+     "number": "039",
+     "name": "Jigglypuff",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/039"
+    },
+    {
+     "id": "sv03.5-040",
+     "number": "040",
+     "name": "Wigglytuff ex",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/040"
+    },
+    {
+     "id": "sv03.5-041",
+     "number": "041",
+     "name": "Zubat",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/041"
+    },
+    {
+     "id": "sv03.5-042",
+     "number": "042",
+     "name": "Golbat",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/042"
+    },
+    {
+     "id": "sv03.5-043",
+     "number": "043",
+     "name": "Oddish",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/043"
+    },
+    {
+     "id": "sv03.5-044",
+     "number": "044",
+     "name": "Gloom",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/044"
+    },
+    {
+     "id": "sv03.5-045",
+     "number": "045",
+     "name": "Vileplume",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/045"
+    },
+    {
+     "id": "sv03.5-046",
+     "number": "046",
+     "name": "Paras",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/046"
+    },
+    {
+     "id": "sv03.5-047",
+     "number": "047",
+     "name": "Parasect",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/047"
+    },
+    {
+     "id": "sv03.5-048",
+     "number": "048",
+     "name": "Venonat",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/048"
+    },
+    {
+     "id": "sv03.5-049",
+     "number": "049",
+     "name": "Venomoth",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/049"
+    },
+    {
+     "id": "sv03.5-050",
+     "number": "050",
+     "name": "Diglett",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/050"
+    },
+    {
+     "id": "sv03.5-051",
+     "number": "051",
+     "name": "Dugtrio",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/051"
+    },
+    {
+     "id": "sv03.5-052",
+     "number": "052",
+     "name": "Meowth",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/052"
+    },
+    {
+     "id": "sv03.5-053",
+     "number": "053",
+     "name": "Persian",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/053"
+    },
+    {
+     "id": "sv03.5-054",
+     "number": "054",
+     "name": "Psyduck",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/054"
+    },
+    {
+     "id": "sv03.5-055",
+     "number": "055",
+     "name": "Golduck",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/055"
+    },
+    {
+     "id": "sv03.5-056",
+     "number": "056",
+     "name": "Mankey",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/056"
+    },
+    {
+     "id": "sv03.5-057",
+     "number": "057",
+     "name": "Primeape",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/057"
+    },
+    {
+     "id": "sv03.5-058",
+     "number": "058",
+     "name": "Growlithe",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/058"
+    },
+    {
+     "id": "sv03.5-059",
+     "number": "059",
+     "name": "Arcanine",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/059"
+    },
+    {
+     "id": "sv03.5-060",
+     "number": "060",
+     "name": "Poliwag",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/060"
+    },
+    {
+     "id": "sv03.5-061",
+     "number": "061",
+     "name": "Poliwhirl",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/061"
+    },
+    {
+     "id": "sv03.5-062",
+     "number": "062",
+     "name": "Poliwrath",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/062"
+    },
+    {
+     "id": "sv03.5-063",
+     "number": "063",
+     "name": "Abra",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/063"
+    },
+    {
+     "id": "sv03.5-064",
+     "number": "064",
+     "name": "Kadabra",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/064"
+    },
+    {
+     "id": "sv03.5-065",
+     "number": "065",
+     "name": "Alakazam ex",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/065"
+    },
+    {
+     "id": "sv03.5-066",
+     "number": "066",
+     "name": "Machop",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/066"
+    },
+    {
+     "id": "sv03.5-067",
+     "number": "067",
+     "name": "Machoke",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/067"
+    },
+    {
+     "id": "sv03.5-068",
+     "number": "068",
+     "name": "Machamp",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/068"
+    },
+    {
+     "id": "sv03.5-069",
+     "number": "069",
+     "name": "Bellsprout",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/069"
+    },
+    {
+     "id": "sv03.5-070",
+     "number": "070",
+     "name": "Weepinbell",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/070"
+    },
+    {
+     "id": "sv03.5-071",
+     "number": "071",
+     "name": "Victreebel",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/071"
+    },
+    {
+     "id": "sv03.5-072",
+     "number": "072",
+     "name": "Tentacool",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/072"
+    },
+    {
+     "id": "sv03.5-073",
+     "number": "073",
+     "name": "Tentacruel",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/073"
+    },
+    {
+     "id": "sv03.5-074",
+     "number": "074",
+     "name": "Geodude",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/074"
+    },
+    {
+     "id": "sv03.5-075",
+     "number": "075",
+     "name": "Graveler",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/075"
+    },
+    {
+     "id": "sv03.5-076",
+     "number": "076",
+     "name": "Golem ex",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/076"
+    },
+    {
+     "id": "sv03.5-077",
+     "number": "077",
+     "name": "Ponyta",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/077"
+    },
+    {
+     "id": "sv03.5-078",
+     "number": "078",
+     "name": "Rapidash",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/078"
+    },
+    {
+     "id": "sv03.5-079",
+     "number": "079",
+     "name": "Slowpoke",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/079"
+    },
+    {
+     "id": "sv03.5-080",
+     "number": "080",
+     "name": "Slowbro",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/080"
+    },
+    {
+     "id": "sv03.5-081",
+     "number": "081",
+     "name": "Magnemite",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/081"
+    },
+    {
+     "id": "sv03.5-082",
+     "number": "082",
+     "name": "Magneton",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/082"
+    },
+    {
+     "id": "sv03.5-083",
+     "number": "083",
+     "name": "Farfetch'd",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/083"
+    },
+    {
+     "id": "sv03.5-084",
+     "number": "084",
+     "name": "Doduo",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/084"
+    },
+    {
+     "id": "sv03.5-085",
+     "number": "085",
+     "name": "Dodrio",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/085"
+    },
+    {
+     "id": "sv03.5-086",
+     "number": "086",
+     "name": "Seel",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/086"
+    },
+    {
+     "id": "sv03.5-087",
+     "number": "087",
+     "name": "Dewgong",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/087"
+    },
+    {
+     "id": "sv03.5-088",
+     "number": "088",
+     "name": "Grimer",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/088"
+    },
+    {
+     "id": "sv03.5-089",
+     "number": "089",
+     "name": "Muk",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/089"
+    },
+    {
+     "id": "sv03.5-090",
+     "number": "090",
+     "name": "Shellder",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/090"
+    },
+    {
+     "id": "sv03.5-091",
+     "number": "091",
+     "name": "Cloyster",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/091"
+    },
+    {
+     "id": "sv03.5-092",
+     "number": "092",
+     "name": "Gastly",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/092"
+    },
+    {
+     "id": "sv03.5-093",
+     "number": "093",
+     "name": "Haunter",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/093"
+    },
+    {
+     "id": "sv03.5-094",
+     "number": "094",
+     "name": "Gengar",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/094"
+    },
+    {
+     "id": "sv03.5-095",
+     "number": "095",
+     "name": "Onix",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/095"
+    },
+    {
+     "id": "sv03.5-096",
+     "number": "096",
+     "name": "Drowzee",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/096"
+    },
+    {
+     "id": "sv03.5-097",
+     "number": "097",
+     "name": "Hypno",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/097"
+    },
+    {
+     "id": "sv03.5-098",
+     "number": "098",
+     "name": "Krabby",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/098"
+    },
+    {
+     "id": "sv03.5-099",
+     "number": "099",
+     "name": "Kingler",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/099"
+    },
+    {
+     "id": "sv03.5-100",
+     "number": "100",
+     "name": "Voltorb",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/100"
+    },
+    {
+     "id": "sv03.5-101",
+     "number": "101",
+     "name": "Electrode",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/101"
+    },
+    {
+     "id": "sv03.5-102",
+     "number": "102",
+     "name": "Exeggcute",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/102"
+    },
+    {
+     "id": "sv03.5-103",
+     "number": "103",
+     "name": "Exeggutor",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/103"
+    },
+    {
+     "id": "sv03.5-104",
+     "number": "104",
+     "name": "Cubone",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/104"
+    },
+    {
+     "id": "sv03.5-105",
+     "number": "105",
+     "name": "Marowak",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/105"
+    },
+    {
+     "id": "sv03.5-106",
+     "number": "106",
+     "name": "Hitmonlee",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/106"
+    },
+    {
+     "id": "sv03.5-107",
+     "number": "107",
+     "name": "Hitmonchan",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/107"
+    },
+    {
+     "id": "sv03.5-108",
+     "number": "108",
+     "name": "Lickitung",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/108"
+    },
+    {
+     "id": "sv03.5-109",
+     "number": "109",
+     "name": "Koffing",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/109"
+    },
+    {
+     "id": "sv03.5-110",
+     "number": "110",
+     "name": "Weezing",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/110"
+    },
+    {
+     "id": "sv03.5-111",
+     "number": "111",
+     "name": "Rhyhorn",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/111"
+    },
+    {
+     "id": "sv03.5-112",
+     "number": "112",
+     "name": "Rhydon",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/112"
+    },
+    {
+     "id": "sv03.5-113",
+     "number": "113",
+     "name": "Chansey",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/113"
+    },
+    {
+     "id": "sv03.5-114",
+     "number": "114",
+     "name": "Tangela",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/114"
+    },
+    {
+     "id": "sv03.5-115",
+     "number": "115",
+     "name": "Kangaskhan ex",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/115"
+    },
+    {
+     "id": "sv03.5-116",
+     "number": "116",
+     "name": "Horsea",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/116"
+    },
+    {
+     "id": "sv03.5-117",
+     "number": "117",
+     "name": "Seadra",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/117"
+    },
+    {
+     "id": "sv03.5-118",
+     "number": "118",
+     "name": "Goldeen",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/118"
+    },
+    {
+     "id": "sv03.5-119",
+     "number": "119",
+     "name": "Seaking",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/119"
+    },
+    {
+     "id": "sv03.5-120",
+     "number": "120",
+     "name": "Staryu",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/120"
+    },
+    {
+     "id": "sv03.5-121",
+     "number": "121",
+     "name": "Starmie",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/121"
+    },
+    {
+     "id": "sv03.5-122",
+     "number": "122",
+     "name": "Mr. Mime",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/122"
+    },
+    {
+     "id": "sv03.5-123",
+     "number": "123",
+     "name": "Scyther",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/123"
+    },
+    {
+     "id": "sv03.5-124",
+     "number": "124",
+     "name": "Jynx ex",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/124"
+    },
+    {
+     "id": "sv03.5-125",
+     "number": "125",
+     "name": "Electabuzz",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/125"
+    },
+    {
+     "id": "sv03.5-126",
+     "number": "126",
+     "name": "Magmar",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/126"
+    },
+    {
+     "id": "sv03.5-127",
+     "number": "127",
+     "name": "Pinsir",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/127"
+    },
+    {
+     "id": "sv03.5-128",
+     "number": "128",
+     "name": "Tauros",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/128"
+    },
+    {
+     "id": "sv03.5-129",
+     "number": "129",
+     "name": "Magikarp",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/129"
+    },
+    {
+     "id": "sv03.5-130",
+     "number": "130",
+     "name": "Gyarados",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/130"
+    },
+    {
+     "id": "sv03.5-131",
+     "number": "131",
+     "name": "Lapras",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/131"
+    },
+    {
+     "id": "sv03.5-132",
+     "number": "132",
+     "name": "Ditto",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/132"
+    },
+    {
+     "id": "sv03.5-133",
+     "number": "133",
+     "name": "Eevee",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/133"
+    },
+    {
+     "id": "sv03.5-134",
+     "number": "134",
+     "name": "Vaporeon",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/134"
+    },
+    {
+     "id": "sv03.5-135",
+     "number": "135",
+     "name": "Jolteon",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/135"
+    },
+    {
+     "id": "sv03.5-136",
+     "number": "136",
+     "name": "Flareon",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/136"
+    },
+    {
+     "id": "sv03.5-137",
+     "number": "137",
+     "name": "Porygon",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/137"
+    },
+    {
+     "id": "sv03.5-138",
+     "number": "138",
+     "name": "Omanyte",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/138"
+    },
+    {
+     "id": "sv03.5-139",
+     "number": "139",
+     "name": "Omastar",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/139"
+    },
+    {
+     "id": "sv03.5-140",
+     "number": "140",
+     "name": "Kabuto",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/140"
+    },
+    {
+     "id": "sv03.5-141",
+     "number": "141",
+     "name": "Kabutops",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/141"
+    },
+    {
+     "id": "sv03.5-142",
+     "number": "142",
+     "name": "Aerodactyl",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/142"
+    },
+    {
+     "id": "sv03.5-143",
+     "number": "143",
+     "name": "Snorlax",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/143"
+    },
+    {
+     "id": "sv03.5-144",
+     "number": "144",
+     "name": "Articuno",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/144"
+    },
+    {
+     "id": "sv03.5-145",
+     "number": "145",
+     "name": "Zapdos ex",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/145"
+    },
+    {
+     "id": "sv03.5-146",
+     "number": "146",
+     "name": "Moltres",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/146"
+    },
+    {
+     "id": "sv03.5-147",
+     "number": "147",
+     "name": "Dratini",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/147"
+    },
+    {
+     "id": "sv03.5-148",
+     "number": "148",
+     "name": "Dragonair",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/148"
+    },
+    {
+     "id": "sv03.5-149",
+     "number": "149",
+     "name": "Dragonite",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/149"
+    },
+    {
+     "id": "sv03.5-150",
+     "number": "150",
+     "name": "Mewtwo",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/150"
+    },
+    {
+     "id": "sv03.5-151",
+     "number": "151",
+     "name": "Mew ex",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/151"
+    },
+    {
+     "id": "sv03.5-152",
+     "number": "152",
+     "name": "Antique Dome Fossil",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/152"
+    },
+    {
+     "id": "sv03.5-153",
+     "number": "153",
+     "name": "Antique Helix Fossil",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/153"
+    },
+    {
+     "id": "sv03.5-154",
+     "number": "154",
+     "name": "Antique Old Amber",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/154"
+    },
+    {
+     "id": "sv03.5-155",
+     "number": "155",
+     "name": "Big Air Balloon",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/155"
+    },
+    {
+     "id": "sv03.5-156",
+     "number": "156",
+     "name": "Bill's Transfer",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/156"
+    },
+    {
+     "id": "sv03.5-157",
+     "number": "157",
+     "name": "Cycling Road",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/157"
+    },
+    {
+     "id": "sv03.5-158",
+     "number": "158",
+     "name": "Daisy's Help",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/158"
+    },
+    {
+     "id": "sv03.5-159",
+     "number": "159",
+     "name": "Energy Sticker",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/159"
+    },
+    {
+     "id": "sv03.5-160",
+     "number": "160",
+     "name": "Erika's Invitation",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/160"
+    },
+    {
+     "id": "sv03.5-161",
+     "number": "161",
+     "name": "Giovanni's Charisma",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/161"
+    },
+    {
+     "id": "sv03.5-162",
+     "number": "162",
+     "name": "Grabber",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/162"
+    },
+    {
+     "id": "sv03.5-163",
+     "number": "163",
+     "name": "Leftovers",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/163"
+    },
+    {
+     "id": "sv03.5-164",
+     "number": "164",
+     "name": "Protective Goggles",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/164"
+    },
+    {
+     "id": "sv03.5-165",
+     "number": "165",
+     "name": "Rigid Band",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/165"
+    },
+    {
+     "id": "sv03.5-166",
+     "number": "166",
+     "name": "Bulbasaur",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/166"
+    },
+    {
+     "id": "sv03.5-167",
+     "number": "167",
+     "name": "Ivysaur",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/167"
+    },
+    {
+     "id": "sv03.5-168",
+     "number": "168",
+     "name": "Charmander",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/168"
+    },
+    {
+     "id": "sv03.5-169",
+     "number": "169",
+     "name": "Charmeleon",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/169"
+    },
+    {
+     "id": "sv03.5-170",
+     "number": "170",
+     "name": "Squirtle",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/170"
+    },
+    {
+     "id": "sv03.5-171",
+     "number": "171",
+     "name": "Wartortle",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/171"
+    },
+    {
+     "id": "sv03.5-172",
+     "number": "172",
+     "name": "Caterpie",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/172"
+    },
+    {
+     "id": "sv03.5-173",
+     "number": "173",
+     "name": "Pikachu",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/173"
+    },
+    {
+     "id": "sv03.5-174",
+     "number": "174",
+     "name": "Nidoking",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/174"
+    },
+    {
+     "id": "sv03.5-175",
+     "number": "175",
+     "name": "Psyduck",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/175"
+    },
+    {
+     "id": "sv03.5-176",
+     "number": "176",
+     "name": "Poliwhirl",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/176"
+    },
+    {
+     "id": "sv03.5-177",
+     "number": "177",
+     "name": "Machoke",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/177"
+    },
+    {
+     "id": "sv03.5-178",
+     "number": "178",
+     "name": "Tangela",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/178"
+    },
+    {
+     "id": "sv03.5-179",
+     "number": "179",
+     "name": "Mr. Mime",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/179"
+    },
+    {
+     "id": "sv03.5-180",
+     "number": "180",
+     "name": "Omanyte",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/180"
+    },
+    {
+     "id": "sv03.5-181",
+     "number": "181",
+     "name": "Dragonair",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/181"
+    },
+    {
+     "id": "sv03.5-182",
+     "number": "182",
+     "name": "Venusaur ex",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/182"
+    },
+    {
+     "id": "sv03.5-183",
+     "number": "183",
+     "name": "Charizard ex",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/183"
+    },
+    {
+     "id": "sv03.5-184",
+     "number": "184",
+     "name": "Blastoise ex",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/184"
+    },
+    {
+     "id": "sv03.5-185",
+     "number": "185",
+     "name": "Arbok ex",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/185"
+    },
+    {
+     "id": "sv03.5-186",
+     "number": "186",
+     "name": "Ninetales ex",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/186"
+    },
+    {
+     "id": "sv03.5-187",
+     "number": "187",
+     "name": "Wigglytuff ex",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/187"
+    },
+    {
+     "id": "sv03.5-188",
+     "number": "188",
+     "name": "Alakazam ex",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/188"
+    },
+    {
+     "id": "sv03.5-189",
+     "number": "189",
+     "name": "Golem ex",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/189"
+    },
+    {
+     "id": "sv03.5-190",
+     "number": "190",
+     "name": "Kangaskhan ex",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/190"
+    },
+    {
+     "id": "sv03.5-191",
+     "number": "191",
+     "name": "Jynx ex",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/191"
+    },
+    {
+     "id": "sv03.5-192",
+     "number": "192",
+     "name": "Zapdos ex",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/192"
+    },
+    {
+     "id": "sv03.5-193",
+     "number": "193",
+     "name": "Mew ex",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/193"
+    },
+    {
+     "id": "sv03.5-194",
+     "number": "194",
+     "name": "Bill's Transfer",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/194"
+    },
+    {
+     "id": "sv03.5-195",
+     "number": "195",
+     "name": "Daisy's Help",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/195"
+    },
+    {
+     "id": "sv03.5-196",
+     "number": "196",
+     "name": "Erika's Invitation",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/196"
+    },
+    {
+     "id": "sv03.5-197",
+     "number": "197",
+     "name": "Giovanni's Charisma",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/197"
+    },
+    {
+     "id": "sv03.5-198",
+     "number": "198",
+     "name": "Venusaur ex",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/198"
+    },
+    {
+     "id": "sv03.5-199",
+     "number": "199",
+     "name": "Charizard ex",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/199"
+    },
+    {
+     "id": "sv03.5-200",
+     "number": "200",
+     "name": "Blastoise ex",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/200"
+    },
+    {
+     "id": "sv03.5-201",
+     "number": "201",
+     "name": "Alakazam ex",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/201"
+    },
+    {
+     "id": "sv03.5-202",
+     "number": "202",
+     "name": "Zapdos ex",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/202"
+    },
+    {
+     "id": "sv03.5-203",
+     "number": "203",
+     "name": "Erika's Invitation",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/203"
+    },
+    {
+     "id": "sv03.5-204",
+     "number": "204",
+     "name": "Giovanni's Charisma",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/204"
+    },
+    {
+     "id": "sv03.5-205",
+     "number": "205",
+     "name": "Mew ex",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/205"
+    },
+    {
+     "id": "sv03.5-206",
+     "number": "206",
+     "name": "Switch",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/206"
+    },
+    {
+     "id": "sv03.5-207",
+     "number": "207",
+     "name": "Basic Psychic Energy",
+     "image": "https://assets.tcgdex.net/en/sv/sv03.5/207"
+    }
+   ]
+  }
+ ]
+}
