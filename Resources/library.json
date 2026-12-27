@@ -1,5 +1,6 @@
 {
  "version": 1,
+ "demo": true,
  "cards": [
   {
    "key": "demo-1-1",

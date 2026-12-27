@@ -6,6 +6,7 @@ A Mac app that shows your Pokémon card collection like the showcase it deserves
 
 ## What it does
 
+- **Add cards from photos**: photograph your binder pages and Binder cuts out the cards, has Claude or ChatGPT name them, and looks up pictures and prices.
 - **Showcase** with your most valuable card, the total value and shelves of highlights.
 - **Binders** you can leaf through, with pages that turn (drag, arrow keys or buttons).
 - **Holographic cards** that tilt and catch the light as you point at them.
@@ -28,23 +29,28 @@ tools/build.sh
 open Binder.app
 ```
 
-The first build downloads the card pictures and today's prices, so it needs a connection.
+The first build downloads the demo card pictures and today's prices, so it needs a connection.
 
-## Your own collection
+## Add your own cards
 
-The repository ships with a small demo collection. To show your own, edit `Resources/library.json`:
+Open **Add cards** in the sidebar.
 
-- `cards`: one entry per card. `key` must be unique and should never change, because your edits are stored under it.
-- `pages`: the binder pages. A page with `pockets: 1` is shown as a card in a toploader.
-- `sets`: each set you own cards from, with its full card list (from [TCGdex](https://tcgdex.dev)). Set completion uses it.
-- `productId`: the card's Cardmarket product number, which its price comes from. Check it against the name and set.
-- `image`: the catalogue picture, for example `cards/base1-4.webp`. Missing pictures are downloaded at build time.
-- `photo`: your own photo of the card (for example `photos/charizard.jpg`), or the same path as `image`.
-- `flag`: `fake` (left out of the total), `check` (needs a second look) or `noprice`.
+1. **Photograph** one binder page per picture, straight from above, with as little glare as you can. Choose the page layout (3 × 3, 2 × 2, 3 × 4, 4 × 3, 4 × 4 or a single card) and drop the photos in.
+2. **Check the outlines.** The cards are found on your Mac. If an outline is off, drag the four handles to the corners of the page.
+3. **Name the cards** with whichever you have:
+   - **Claude Code** or **Codex**, if installed and signed in. Binder runs it for you, using your own plan.
+   - **Copy and paste**: paste one picture and the instructions into claude.ai or ChatGPT, then paste the answer back. No install or API key needed.
+4. **Check the cards**, fix any wrong ones, and add them. The demo collection disappears once your own cards are in.
 
-Then run `tools/build.sh` again. An AI coding assistant can fill in the file from photos of your binder pages; check what it identifies.
+![Card outlines found on a binder page](docs/import-outlines.jpg)
 
-Values you set in the app and the price history are kept in `~/Library/Application Support/Binder/`. Rebuilding does not touch them.
+![Checking the named cards before adding them](docs/import-review.jpg)
+
+AI can misread a card, so look over the list, especially the orange ones. Sideways or face-down cards and Topps cards may need handling by hand.
+
+**Privacy:** photos stay on your Mac except for the cut-out card pictures, which go to Anthropic or OpenAI only through the option you pick, under your own account. Card names are looked up on TCGdex.
+
+Imported cards are saved in `~/Library/Application Support/Binder/`, with your own values and price history. Rebuilding the app does not touch them.
 
 ## Tests
 

@@ -64,6 +64,15 @@ public enum PriceService {
         return kept
     }
 
+    /// The whole file, for pricing cards that are not in the library yet.
+    public static func everything() async throws -> PriceGuide {
+        let (data, response) = try await URLSession.shared.data(for: URLRequest(url: url, timeoutInterval: 120))
+        let status = (response as? HTTPURLResponse)?.statusCode ?? 0
+        guard status == 200 else { throw PriceError.badStatus(status) }
+        guard let guide = try? JSONDecoder().decode(PriceGuide.self, from: data), !guide.priceGuides.isEmpty else { throw PriceError.unreadable }
+        return guide
+    }
+
     /// Returns nil when Cardmarket has nothing newer than `etag`.
     public static func fetch(etag: String?, keeping ids: Set<Int>) async throws -> (PriceGuide, String?)? {
         var r = URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 60)

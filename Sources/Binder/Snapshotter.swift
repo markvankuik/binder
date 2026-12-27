@@ -4,11 +4,26 @@ import SwiftUI
 
 /// Test builds only: writes a picture of this app's own window, then quits.
 @MainActor enum Snapshotter {
-    static func run(model: AppModel, select: (Card?) -> Void) async {
+    static func run(model: AppModel, importer: ImportSession, select: (Card?) -> Void) async {
         let env = ProcessInfo.processInfo.environment
         guard let out = env["BINDER_SHOT"] else { return }
         if let key = env["BINDER_CARD"] { select(model.library.cards.first { $0.key == key }) }
         try? await Task.sleep(for: .seconds(4))
+        // Walks the import: BINDER_IMPORT lists photos, BINDER_UNTIL says how far to go (adjust, identify, review or added).
+        if let list = env["BINDER_IMPORT"] {
+            let until = env["BINDER_UNTIL"] ?? "adjust"
+            await importer.add(list.split(separator: ",").map { URL(fileURLWithPath: String($0)) })
+            if until != "adjust" {
+                await importer.cut()
+                if let m = env["BINDER_METHOD"].flatMap(Assistant.init) { importer.method = m }
+                if until != "identify" { await importer.identify() }
+                if let answers = env["BINDER_ANSWER"] { for file in answers.split(separator: ",") { await importer.use(answer: (try? String(contentsOfFile: String(file), encoding: .utf8)) ?? "") } }
+                if until == "added" { _ = await importer.commit(into: model) }
+            }
+            print("import", importer.stage, importer.pockets.count, "pockets", importer.pockets.filter(\.include).count, "chosen", importer.problem ?? "")
+            for p in importer.pockets { print(" ", p.number, p.card?.name ?? "-", p.card?.setName ?? "", p.card?.numberLabel ?? "", p.card?.productId ?? 0, p.sure ? "" : "CHECK") }
+            try? await Task.sleep(for: .seconds(2))
+        }
         for step in (env["BINDER_DO"] ?? "").split(separator: ";").map(String.init) {
             guard let w = NSApp.windows.first(where: { $0.isVisible }) else { break }
             let parts = step.split(separator: ":", maxSplits: 1).map(String.init)

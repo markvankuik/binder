@@ -19,7 +19,7 @@ struct BinderApp: App {
 }
 
 enum Section: String, CaseIterable, Identifiable {
-    case showcase = "Showcase", library = "Library", binder = "Binders", movers = "Biggest movers", sets = "Sets", check = "To check"
+    case showcase = "Showcase", library = "Library", binder = "Binders", movers = "Biggest movers", sets = "Sets", check = "To check", add = "Add cards"
     var id: Self { self }
     var icon: String {
         switch self {
@@ -29,6 +29,7 @@ enum Section: String, CaseIterable, Identifiable {
         case .movers: "chart.line.uptrend.xyaxis"
         case .sets: "checklist"
         case .check: "exclamationmark.circle"
+        case .add: "plus.viewfinder"
         }
     }
 }
@@ -39,6 +40,7 @@ struct RootView: View {
     @State private var section: Section? = Section(rawValue: Launch.value("SECTION") ?? "") ?? .showcase
     @State private var selected: Card?
     @State private var binderPage: String? = Launch.value("PAGE")
+    @State private var importer = ImportSession()
 
     var body: some View {
         NavigationSplitView {
@@ -56,6 +58,7 @@ struct RootView: View {
                 case .movers: MoversView(selected: $selected)
                 case .sets: SetsView(selected: $selected)
                 case .check: CheckView(selected: $selected)
+                case .add: ImportView(session: importer, show: { page in binderPage = page; section = .binder })
                 }
             }
             .frame(maxWidth: .infinity, maxHeight: .infinity)
@@ -70,7 +73,7 @@ struct RootView: View {
         .task {
             await model.refresh()
             #if SNAPSHOT
-            await Snapshotter.run(model: model, select: { selected = $0 })
+            await Snapshotter.run(model: model, importer: importer, select: { selected = $0 })
             #endif
         }
         .onChange(of: phase) { _, new in if new == .active { Task { await model.refreshIfStale() } } }

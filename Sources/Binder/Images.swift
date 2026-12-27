@@ -6,7 +6,13 @@ enum Assets {
         if let r = Bundle.main.resourceURL?.appending(path: "Library"), FileManager.default.fileExists(atPath: r.path) { return r }
         return URL(fileURLWithPath: #filePath).deletingLastPathComponent().appending(path: "../../Resources").standardized
     }()
-    static func url(_ path: String) -> URL { root.appending(path: path) }
+    /// The user's own files: edits, prices and imported cards.
+    static let userFolder = Launch.value("DATA").map { URL(fileURLWithPath: $0) } ?? URL.applicationSupportDirectory.appending(path: "Binder")
+    /// An imported picture wins over a shipped one with the same name.
+    static func url(_ path: String) -> URL {
+        let mine = userFolder.appending(path: path)
+        return path.contains("/") && FileManager.default.fileExists(atPath: mine.path) ? mine : root.appending(path: path)
+    }
 }
 
 /// Decodes card images at the size they are shown, off the main thread.

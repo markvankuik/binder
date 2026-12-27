@@ -120,7 +120,7 @@ struct BinderCover: View {
                     }
                     VStack(spacing: 2) {
                         Text(value.euro).font(.display(24)).foregroundStyle(Theme.gold).monospacedDigit()
-                        Text("\(cards) cards, \(pages) pages").font(.callout).foregroundStyle(.white.opacity(0.6))
+                        Text("\(cards) \(cards == 1 ? "card" : "cards"), \(pages) \(pages == 1 ? "page" : "pages")").font(.callout).foregroundStyle(.white.opacity(0.6))
                     }
                 }
                 .padding(.leading, 30).padding(.horizontal, 14).frame(maxWidth: .infinity)
@@ -228,7 +228,7 @@ struct OpenBinder: View {
     @ViewBuilder private func sheet(_ side: Side, size: CGSize, card: Double, isLeft: Bool) -> some View {
         Group {
             switch side {
-            case .page(let page): SleevePage(cards: model.library.cards.filter { $0.page == page.id }, number: page.number, card: card, isLeft: isLeft, selected: $selected)
+            case .page(let page): SleevePage(cards: model.library.cards.filter { $0.page == page.id }, page: page, card: card, isLeft: isLeft, selected: $selected)
             case .front: insideCover(front: true)
             case .back: insideCover(front: false)
             }
@@ -244,7 +244,7 @@ struct OpenBinder: View {
             VStack(spacing: 12) {
                 if front {
                     Text(name).font(.display(28)).foregroundStyle(Theme.gold).multilineTextAlignment(.center)
-                    Text("\(cards.filter { $0.kind != .facedown }.count) cards on \(pages.count) pages").foregroundStyle(.white.opacity(0.65))
+                    Text("\(cards.filter { $0.kind != .facedown }.count) cards on \(pages.count) \(pages.count == 1 ? "page" : "pages")").foregroundStyle(.white.opacity(0.65))
                     Text(cards.reduce(0) { $0 + model.valuer.value($1) }.euro).font(.display(34)).foregroundStyle(.white).monospacedDigit()
                     if let best = model.best(cards) {
                         Button { selected = best } label: { HoloCard(card: best).frame(maxWidth: 150, maxHeight: 210) }.buttonStyle(.plain)
@@ -346,13 +346,20 @@ private struct Leaf<Front: View, Back: View>: View, Animatable {
     }
 }
 
-/// A black sleeve page with nine plastic pockets.
+/// A black sleeve page with its plastic pockets.
 private struct SleevePage: View {
     let cards: [Card]
-    let number: Int
+    let page: BinderPage
     let card: Double
     let isLeft: Bool
     @Binding var selected: Card?
+
+    private var rows: Int { (page.pockets + page.across - 1) / page.across }
+    /// Fits any layout into the room nine cards would take.
+    private var width: Double {
+        let w = card * 3 + 16, h = card * 88 / 63 * 3 + 16
+        return min((w - 8 * Double(page.across - 1)) / Double(page.across), (h - 8 * Double(rows - 1)) / Double(rows) * 63 / 88)
+    }
 
     var body: some View {
         ZStack {
@@ -360,18 +367,18 @@ private struct SleevePage: View {
             // The page curves down into the spine.
             LinearGradient(colors: [.black.opacity(0.55), .clear], startPoint: isLeft ? .trailing : .leading, endPoint: isLeft ? UnitPoint(x: 0.8, y: 0.5) : UnitPoint(x: 0.2, y: 0.5))
             VStack(spacing: 8) {
-                ForEach(0..<3, id: \.self) { r in
+                ForEach(0..<rows, id: \.self) { r in
                     HStack(spacing: 8) {
-                        ForEach(0..<3, id: \.self) { c in
-                            Pocket(cards: cards.filter { $0.pocket == r * 3 + c + 1 }.sorted { $0.depth < $1.depth }, selected: $selected)
-                                .frame(width: card, height: card * 88 / 63)
+                        ForEach(0..<page.across, id: \.self) { c in
+                            Pocket(cards: cards.filter { $0.pocket == r * page.across + c + 1 }.sorted { $0.depth < $1.depth }, selected: $selected)
+                                .frame(width: width, height: width * 88 / 63)
                         }
                     }
                 }
             }
         }
         .overlay(alignment: isLeft ? .bottomLeading : .bottomTrailing) {
-            Text("\(number)").font(.system(size: 9, weight: .medium, design: .serif)).foregroundStyle(.white.opacity(0.35)).padding(.horizontal, 6).padding(.bottom, 2)
+            Text("\(page.number)").font(.system(size: 9, weight: .medium, design: .serif)).foregroundStyle(.white.opacity(0.35)).padding(.horizontal, 6).padding(.bottom, 2)
         }
         .overlay { RoundedRectangle(cornerRadius: 10).strokeBorder(.white.opacity(0.1)) }
     }

@@ -43,6 +43,13 @@ public struct BinderPage: Codable, Identifiable, Hashable, Sendable {
     public var binder: String
     public var number: Int
     public var pockets: Int
+    /// Pockets across; left out for the usual 3 (2 on a page of four).
+    public var columns: Int?
+
+    public init(id: String, binder: String, number: Int, pockets: Int, columns: Int? = nil) {
+        self.id = id; self.binder = binder; self.number = number; self.pockets = pockets; self.columns = columns
+    }
+    public var across: Int { columns ?? (pockets == 4 ? 2 : pockets == 1 ? 1 : 3) }
 }
 
 public struct SetCard: Codable, Identifiable, Hashable, Sendable {
@@ -66,6 +73,12 @@ public struct Library: Codable, Sendable {
     public var cards: [Card]
     public var pages: [BinderPage]
     public var sets: [CardSet]
+    /// Set on the sample library in the repository: it is hidden once you add your own cards.
+    public var demo: Bool?
+
+    public init(cards: [Card], pages: [BinderPage], sets: [CardSet], demo: Bool? = nil) {
+        self.cards = cards; self.pages = pages; self.sets = sets; self.demo = demo
+    }
 }
 
 /// What the user changed in the app, stored apart from the library so rebuilding the library keeps it.

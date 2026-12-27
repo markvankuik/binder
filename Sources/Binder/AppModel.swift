@@ -5,7 +5,11 @@ import SwiftUI
 final class AppModel {
     enum Status: Equatable { case idle, checking, failed(String) }
 
-    let library: Library
+    private(set) var library: Library
+    /// Cards imported in the app, kept with the user's other files.
+    private(set) var mine: Library
+    private let shipped: Library
+    private var guide: PriceGuide
     private(set) var valuer: Valuer
     private(set) var priceDay: String
     private(set) var history: [Snapshot]
@@ -13,25 +17,30 @@ final class AppModel {
     private(set) var lastChecked: Date?
     private var etag: String?
     private let folder: URL
-    private let trackedIDs: Set<Int>
+    private var trackedIDs: Set<Int> { Set(library.cards.compactMap(\.productId)) }
 
-    struct SavedPrices: Codable { var etag: String?; var guide: PriceGuide }
+    struct SavedPrices: Codable { var etag: String?; var guide: PriceGuide; var tracked: Set<Int>? }
 
     init() {
-        folder = Launch.value("DATA").map { URL(fileURLWithPath: $0) } ?? URL.applicationSupportDirectory.appending(path: "Binder")
+        let folder = Assets.userFolder
+        self.folder = folder
         try? FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
         func bundled<T: Decodable>(_ name: String) -> T {
             try! JSONDecoder().decode(T.self, from: Data(contentsOf: Assets.url(name)))
         }
-        library = bundled("library.json")
-        let ids = Set(library.cards.compactMap(\.productId))
-        trackedIDs = ids
+        let shipped: Library = bundled("library.json")
+        let mine: Library = Self.read(folder.appending(path: "additions.json")) ?? Library(cards: [], pages: [], sets: [])
+        let library = shipped.adding(mine)
+        self.shipped = shipped; self.mine = mine; self.library = library
         let seed: PriceGuide = bundled("seed-prices.json")
         let saved: SavedPrices? = Self.read(folder.appending(path: "prices.json"))
         // Cards added since the last download are missing from the saved file: use the bundled prices until the next one.
         let usable = saved.flatMap { s in s.guide.day >= seed.day && Set(s.guide.priceGuides.map(\.idProduct)).isSuperset(of: seed.priceGuides.map(\.idProduct)) ? s : nil }
         let guide = usable?.guide ?? seed
-        etag = usable?.etag
+        self.guide = guide
+        // Ask for the whole file again if some card has never had its price downloaded.
+        let ids = Set(library.cards.compactMap(\.productId))
+        etag = usable.flatMap { ids.isSubset(of: $0.tracked ?? Set($0.guide.priceGuides.map(\.idProduct))) ? $0.etag : nil }
         valuer = Valuer(cards: library.cards, edits: Self.read(folder.appending(path: "edits.json")) ?? [:], guide: guide)
         priceDay = guide.day
         history = Snapshot.merge(Snapshot(guide), into: Self.read(folder.appending(path: "history.json")) ?? [])
@@ -59,12 +68,15 @@ final class AppModel {
         guard status != .checking else { return }
         status = .checking
         do {
-            if let (guide, tag) = try await PriceService.fetch(etag: etag, keeping: trackedIDs) {
+            let wanted = trackedIDs
+            if let (fresh, tag) = try await PriceService.fetch(etag: etag, keeping: wanted) {
+                guide = fresh
+                // Cards may have been added while this was downloading.
                 valuer = Valuer(cards: library.cards, edits: valuer.edits, guide: guide)
                 priceDay = guide.day; etag = tag
                 history = Snapshot.merge(Snapshot(guide), into: history)
                 status = .idle
-                write(SavedPrices(etag: tag, guide: guide), "prices.json")
+                write(SavedPrices(etag: tag, guide: guide, tracked: wanted), "prices.json")
             } else { status = .idle }
             write(history, "history.json")
             lastChecked = .now
@@ -73,6 +85,42 @@ final class AppModel {
             status = .failed(offline ? "No connection to Cardmarket. These are the last saved prices." : "Couldn't update prices. These are the last saved ones.")
             NSLog("Price update failed: %@", String(describing: error))
         }
+    }
+
+    // MARK: Imported cards
+
+    /// Adds imported pages, with the prices already downloaded for them.
+    func add(_ new: Library, prices: [PriceEntry]) throws {
+        var all = mine
+        all.cards += new.cards
+        all.pages += new.pages
+        all.sets += new.sets.filter { s in !all.sets.contains { $0.id == s.id } }
+        try save(all)
+        let known = Set(guide.priceGuides.map(\.idProduct))
+        guide.priceGuides += prices.filter { !known.contains($0.idProduct) }
+        reload()
+    }
+
+    func removeImported(page: String) {
+        var all = mine
+        for card in all.cards where card.page == page { try? FileManager.default.removeItem(at: folder.appending(path: card.photo)) }
+        all.cards.removeAll { $0.page == page }
+        all.pages.removeAll { $0.id == page }
+        do { try save(all); reload() } catch { status = .failed("Couldn't save your changes: \(error.localizedDescription)") }
+    }
+
+    private func save(_ new: Library) throws {
+        try JSONEncoder().encode(new).write(to: folder.appending(path: "additions.json"), options: .atomic)
+        mine = new
+    }
+
+    private func reload() {
+        library = shipped.adding(mine)
+        valuer = Valuer(cards: library.cards, edits: valuer.edits, guide: guide)
+        history = Snapshot.merge(Snapshot(guide), into: history)
+        etag = nil
+        lastChecked = nil
+        Task { await refresh() }
     }
 
     var previous: Snapshot? { history.count > 1 ? history[history.count - 2] : nil }
