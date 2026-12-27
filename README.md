@@ -35,7 +35,7 @@ The first build downloads the demo card pictures and today's prices, so it needs
 
 Open **Add cards** in the sidebar.
 
-1. **Photograph** one binder page per picture, straight from above, with as little glare as you can. Choose the page layout (3 × 3, 2 × 2, 3 × 4, 4 × 3, 4 × 4 or a single card) and drop the photos in.
+1. **Photograph** one binder page per picture, straight from above, with as little glare as you can. Choose the page layout (3 × 3, 2 × 2, 3 × 4, 4 × 3, 4 × 4 or a single card), type a binder name or pick one of yours under **Choose existing**, and drop the photos in.
 2. **Check the outlines.** The cards are found on your Mac. If an outline is off, drag the four handles to the corners of the page.
 3. **Name the cards** with whichever you have:
    - **Claude Code** or **Codex**, if installed and signed in. Binder runs it for you, using your own plan.

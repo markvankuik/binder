@@ -99,6 +99,12 @@ private struct ChooseStep: View {
         ("16 pockets, 4 × 4", PageLayout(columns: 4, rows: 4)), ("A single card", PageLayout(columns: 1, rows: 1)),
     ]
 
+    /// Binders you already have, so a new page can join one without typing its name.
+    private var binders: [String] {
+        if model.library.demo == true && model.mine.cards.isEmpty { return [] }
+        return model.library.pages.reduce(into: []) { if $1.pockets > 1 && !$0.contains($1.binder) { $0.append($1.binder) } }
+    }
+
     var body: some View {
         VStack(alignment: .leading, spacing: 22) {
             Grid(alignment: .leading, verticalSpacing: 10) {
@@ -111,7 +117,14 @@ private struct ChooseStep: View {
                 if session.layout.pockets > 1 {
                     GridRow {
                         Text("Binder name")
-                        TextField("Binder name", text: $session.binder).labelsHidden().frame(width: 220)
+                        HStack(spacing: 8) {
+                            TextField("Binder name", text: $session.binder).labelsHidden().frame(width: 220)
+                            if !binders.isEmpty {
+                                Menu("Choose existing") {
+                                    ForEach(binders, id: \.self) { name in Button(name) { session.binder = name } }
+                                }.fixedSize()
+                            }
+                        }
                     }
                 }
             }
